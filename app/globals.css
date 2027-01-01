@@ -65,7 +65,7 @@
 .dark .leaflet-container .leaflet-control-attribution a {
   @apply text-leaf;
 }
-.division-label {
+.area-label {
   @apply !flex items-center justify-center whitespace-nowrap text-sm font-semibold text-ink;
   text-shadow:
     0 0 3px rgb(var(--surface)),

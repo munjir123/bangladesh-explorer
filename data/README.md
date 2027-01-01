@@ -1,7 +1,7 @@
 # Open data
 
 Everything here is free to reuse. The running site also serves the boundaries at
-`/geojson/divisions.geojson`, with CORS enabled.
+`/geojson/divisions.geojson` and `/geojson/districts.geojson`, with CORS enabled.
 
 | File                        | Contents                                    | Records |
 | --------------------------- | ------------------------------------------- | ------- |
@@ -12,6 +12,7 @@ Everything here is free to reuse. The running site also serves the boundaries at
 | `thanas.json`               | Metropolitan thanas (থানা), **still empty** | 0       |
 | `division-stats.json`       | Population and area per division            | 8       |
 | `geojson/divisions.geojson` | Division outlines, simplified for the web   | 8       |
+| `geojson/districts.geojson` | District outlines, simplified for the web   | 64      |
 
 The record format is described in [`lib/types.ts`](../lib/types.ts). `id` equals the BBS geocode,
 except for 2 upazilas and 151 unions in the source that have no code yet; theirs start with
@@ -21,8 +22,8 @@ except for 2 upazilas and 151 unions in the source that have no code yet; theirs
 
 - **Boundaries and geocodes:** Bangladesh Bureau of Statistics (BBS), published by UN OCHA as
   [COD-AB Bangladesh](https://data.humdata.org/dataset/cod-ab-bgd),
-  [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/). Changes made here: districts
-  merged into divisions, outlines simplified, islets under 1 km² removed. **Credit BBS and UN OCHA
+  [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/). Changes made here: outlines
+  simplified, islets under 1 km² removed, districts merged into divisions, current spellings used. **Credit BBS and UN OCHA
   if you reuse them.**
 - **Bangla names and the combined tables:**
   [nuhil/bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode), MIT, © 2014 Nuhil Mehdy.

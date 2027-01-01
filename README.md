@@ -4,19 +4,23 @@ An open-source, bilingual (Bangla and English) interactive map and geography pla
 
 বাংলাদেশের মানচিত্র ও ভূগোলের উন্মুক্ত, দ্বিভাষিক প্ল্যাটফর্ম।
 
-| Home (বাংলা)                                | Map                                           |
-| ------------------------------------------- | --------------------------------------------- |
-| ![Home page](docs/screenshots/home.jpg)     | ![Division details](docs/screenshots/map.jpg) |
-| **Dark mode**                               | **Quiz**                                      |
-| ![Dark mode](docs/screenshots/map-dark.jpg) | ![Outline quiz](docs/screenshots/quiz.jpg)    |
+| Home (বাংলা)                                              | Map                                             |
+| --------------------------------------------------------- | ----------------------------------------------- |
+| ![Home page](docs/screenshots/home.jpg)                   | ![Division details](docs/screenshots/map.jpg)   |
+| **Dark mode**                                             | **Quiz**                                        |
+| ![Dark mode](docs/screenshots/map-dark.jpg)               | ![Outline quiz](docs/screenshots/quiz.jpg)      |
+| **District on the map**                                   | **District page**                               |
+| ![District on the map](docs/screenshots/map-district.jpg) | ![District page](docs/screenshots/district.jpg) |
 
 ## What works today
 
-- Interactive map of all eight divisions with real boundaries, details and shareable links
-- Directory of all 64 districts
+- Interactive map with real boundaries: open a division to see its districts, and a district to see
+  its upazilas, with shareable links
+- A page for each of the 64 districts, with its map, upazilas and neighbouring districts
 - "Guess the division from its outline" quiz with score tracking
 - Bangla by default, with an English switch, Bangla numerals and dark mode
-- Open data: names and codes for divisions, districts, upazilas and unions, plus division GeoJSON
+- Open data: names and codes for divisions, districts, upazilas and unions, plus GeoJSON
+  outlines of divisions and districts
 
 This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned.
 
@@ -83,11 +87,13 @@ If you use your own domain, set `NEXT_PUBLIC_SITE_URL` in Vercel. In a fork, als
 
 ## Roadmap
 
-None of these are built yet. Contributions are welcome.
+Unticked items are not built yet. Contributions are welcome.
 
 **Maps and data**
 
-- [ ] District, upazila, union and thana boundaries, with a page for each
+- [x] District boundaries, with a page for each
+- [ ] Upazila, union and thana boundaries, with a page for each
+- [ ] District population and area figures
 - [ ] Topic maps: rivers, climate, disasters, population density, air quality, traffic, railways
 - [ ] 3D terrain per district (Three.js or deck.gl)
 - [ ] Live weather, flood and air-quality layers

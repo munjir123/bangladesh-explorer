@@ -26,9 +26,9 @@
   },
   "Map": {
     "title": "Interactive map",
-    "description": "Explore the eight divisions of Bangladesh on an interactive map.",
+    "description": "Explore the divisions and districts of Bangladesh on an interactive map.",
     "divisions": "Divisions",
-    "hint": "Choose a division from the list or the map.",
+    "hint": "Choose a division from the list or the map to see its districts.",
     "regionLabel": "Interactive map of Bangladesh. The division list offers the same choices for keyboard and screen-reader users.",
     "loading": "Loading map…",
     "error": "The boundaries could not be loaded. Check your connection and try again.",
@@ -41,13 +41,30 @@
     "districts": "Districts in this division",
     "statsNote": "Sample figures: BBS Census 2022, preliminary count.",
     "correction": "Suggest a correction",
-    "boundaryCredit": "Boundaries: BBS / UN OCHA (CC BY-IGO)"
+    "boundaryCredit": "Boundaries: BBS / UN OCHA (CC BY-IGO)",
+    "districtHint": "Choose a district to see its upazilas.",
+    "backTo": "Back to {name}",
+    "division": "Division",
+    "upazilaCount": "Upazilas",
+    "upazilas": "Upazilas in this district",
+    "districtPage": "Open the district page"
   },
   "Explore": {
     "title": "Divisions and districts",
     "description": "All 64 districts of Bangladesh, grouped by their eight divisions.",
     "count": "{count, plural, one {{value} district} other {{value} districts}}",
     "open": "Show {name} on the map"
+  },
+  "District": {
+    "title": "{name} District",
+    "description": "Map of {name} District in {division} Division, Bangladesh, with its {count} upazilas and neighbouring districts.",
+    "intro": "One of the {count} districts of {division} Division.",
+    "mapLabel": "Map of the districts of {division} Division, with {name} highlighted. Choose another district to open its page.",
+    "openMap": "Open on the interactive map",
+    "upazilas": "Upazilas ({count})",
+    "neighbours": "Neighbouring districts",
+    "boundaryNote": "Based on simplified boundaries.",
+    "back": "All districts"
   },
   "Quiz": {
     "title": "Guess the division",
@@ -75,7 +92,7 @@
     "badge": "Open Source on GitHub",
     "contribute": "Contribute",
     "report": "Report an issue",
-    "data": "Download division boundaries (GeoJSON)",
+    "data": "Open map data (GeoJSON)",
     "credit": "Boundaries: Bangladesh Bureau of Statistics and UN OCHA, CC BY 3.0 IGO. Code: MIT licence.",
     "label": "Footer"
   },

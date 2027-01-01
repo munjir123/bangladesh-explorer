@@ -14,8 +14,6 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   return pageMetadata(locale, '/explore', { title: t('title'), description: t('description') });
 }
 
-// TODO(roadmap): link each district to its own page (/explore/[district]) with its map,
-// 3D terrain, famous food, travel cheat-sheet and printable worksheet.
 export default async function ExplorePage({ params: { locale } }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations('Explore');
@@ -41,9 +39,16 @@ export default async function ExplorePage({ params: { locale } }: Props) {
                   {t('count', { count, value: formatNumber(count, locale) })}
                 </p>
               </div>
-              <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5">
+              <ul className="mt-3 flex flex-wrap gap-x-5">
                 {division.districts.map((district) => (
-                  <li key={district.id}>{localName(district, locale)}</li>
+                  <li key={district.id}>
+                    <Link
+                      href={`/explore/${district.slug}`}
+                      className="inline-flex min-h-9 items-center underline decoration-line decoration-2 underline-offset-4 hover:text-leaf hover:decoration-leaf"
+                    >
+                      {localName(district, locale)}
+                    </Link>
+                  </li>
                 ))}
               </ul>
               <Link

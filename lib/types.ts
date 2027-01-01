@@ -56,16 +56,23 @@ export interface DivisionStats {
   area_km2: number;
 }
 
-/** What the map and explore pages need to know about one division. */
-export interface DivisionSummary extends Pick<Division, 'id' | 'name_bn' | 'name_en'> {
-  stats: DivisionStats;
-  districts: Pick<District, 'id' | 'name_bn' | 'name_en'>[];
+/** The minimum needed to show and link to a place. */
+export type Place = Pick<AdminUnit, 'id' | 'name_bn' | 'name_en'>;
+
+export interface DistrictSummary extends Place {
+  /** Used in the address of the district's page: /explore/<slug> */
+  slug: string;
+  upazilas: Place[];
 }
 
-export interface BoundaryProperties {
-  id: string;
-  name_bn: string;
-  name_en: string;
+/** What the map and explore pages need to know about one division. */
+export interface DivisionSummary extends Place {
+  stats: DivisionStats;
+  districts: DistrictSummary[];
+}
+
+export interface BoundaryProperties extends Place {
+  parent_id: string | null;
 }
 
 export type BoundaryCollection = GeoJSON.FeatureCollection<

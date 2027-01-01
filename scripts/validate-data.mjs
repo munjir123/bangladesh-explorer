@@ -36,10 +36,19 @@ check(ids.division.size === 8, `expected 8 divisions, found ${ids.division.size}
 check(ids.district.size === 64, `expected 64 districts, found ${ids.district.size}`);
 
 const stats = read('data/division-stats.json').divisions;
-const outlines = new Set(read('data/geojson/divisions.geojson').features.map((f) => f.id));
-for (const id of ids.division) {
-  check(outlines.has(id), `divisions.geojson: no outline for ${id}`);
-  check(stats[id], `division-stats.json: no entry for ${id}`);
+for (const id of ids.division) check(stats[id], `division-stats.json: no entry for ${id}`);
+
+for (const [level, file] of LEVELS.slice(0, 2)) {
+  const parents = new Map(read(`data/${file}.json`).map((unit) => [unit.id, unit.parent_id]));
+  const { features } = read(`data/geojson/${file}.geojson`);
+  const outlines = new Set(features.map((feature) => feature.properties.id));
+  for (const id of ids[level]) check(outlines.has(id), `${file}.geojson: no outline for ${id}`);
+  for (const { properties } of features) {
+    check(
+      properties.parent_id === parents.get(properties.id),
+      `${file}.geojson: ${properties.id} does not match its record in ${file}.json`,
+    );
+  }
 }
 
 const keys = (node, prefix = '') =>

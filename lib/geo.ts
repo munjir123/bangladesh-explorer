@@ -1,5 +1,6 @@
 import type { Polygon, MultiPolygon, Position } from 'geojson';
 import polylabel from 'polylabel';
+import type { BoundaryCollection } from './types';
 
 type Area = Polygon | MultiPolygon;
 
@@ -62,4 +63,50 @@ export function labelPoint(geometry: Area): [number, number] {
     }
   }
   return [best.lon, best.lat];
+}
+
+/**
+ * Ids of the areas that share a border with the given one. Our boundary files keep identical
+ * points along shared borders, so two points in common mean a common edge.
+ */
+export function neighbourIds({ features }: BoundaryCollection, id: string): string[] {
+  const pointsOf = (geometry: Area) => new Set(polygonsOf(geometry).flat(2).map(String));
+  const own = features.find(({ properties }) => properties.id === id);
+  if (!own) return [];
+  const ownPoints = pointsOf(own.geometry);
+  return features
+    .filter((feature) => feature !== own)
+    .filter(({ geometry }) => {
+      const shared = Array.from(pointsOf(geometry)).filter((point) => ownPoints.has(point));
+      return shared.length >= 2;
+    })
+    .map(({ properties }) => properties.id);
+}
+
+export interface Label {
+  text: string;
+  x: number;
+  y: number;
+}
+
+/**
+ * Moves labels up or down where they would cover each other. Earlier labels keep their place,
+ * so put the most important one first. Widths are estimates, as there is no browser to measure in.
+ */
+export function separateLabels<T extends Label>(labels: T[], fontSize: number): T[] {
+  // Combining vowel signs do not add width, which matters for Bangla.
+  const width = ({ text }: Label) => text.replace(/\p{Mn}/gu, '').length * fontSize * 0.55;
+  const steps = [0, 0.5, -0.5, 1, -1, 1.5, -1.5].map((step) => step * fontSize);
+  const placed: T[] = [];
+  for (const label of labels) {
+    const isFree = (y: number) =>
+      placed.every(
+        (other) =>
+          Math.abs(other.x - label.x) > (width(other) + width(label)) / 2 ||
+          Math.abs(other.y - y) >= fontSize,
+      );
+    const step = steps.find((candidate) => isFree(label.y + candidate)) ?? 0;
+    placed.push({ ...label, y: label.y + step });
+  }
+  return placed;
 }

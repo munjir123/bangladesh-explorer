@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { QuizGame, type QuizPlace } from '@/components/quiz/QuizGame';
 import type { Locale } from '@/i18n/routing';
-import { getDivisionBoundaries } from '@/lib/data';
+import { getBoundaries } from '@/lib/data';
 import { fitProjection, toSvgPath } from '@/lib/geo';
 import { SILHOUETTE_SIZE } from '@/lib/quiz';
 import { pageMetadata } from '@/lib/site';
@@ -19,7 +19,7 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
 export default async function QuizPage({ params: { locale } }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations('Quiz');
-  const { features } = await getDivisionBoundaries();
+  const { features } = await getBoundaries('divisions.geojson');
   const places: QuizPlace[] = features.map(({ properties, geometry }) => ({
     ...properties,
     path: toSvgPath(geometry, fitProjection([geometry], SILHOUETTE_SIZE, SILHOUETTE_SIZE, 10)),

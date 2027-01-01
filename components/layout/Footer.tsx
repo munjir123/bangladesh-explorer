@@ -33,7 +33,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="/geojson/divisions.geojson" download className={linkClass}>
+                <a href={`${GITHUB_URL}/tree/main/data`} className={linkClass}>
                   {t('Footer.data')}
                 </a>
               </li>
