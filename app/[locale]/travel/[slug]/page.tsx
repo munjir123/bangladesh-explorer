@@ -8,7 +8,7 @@ import type { Locale } from '@/i18n/routing';
 import { correctionUrl, pageMetadata } from '@/lib/site';
 import { CHEAT_SHEETS, EMERGENCY_NUMBERS } from '@/lib/travel';
 
-type Props = { params: { locale: Locale; slug: string } };
+type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
 export function generateStaticParams() {
   return CHEAT_SHEETS.map(({ slug }) => ({ slug }));
@@ -16,7 +16,8 @@ export function generateStaticParams() {
 
 const findSheet = (slug: string) => CHEAT_SHEETS.find((sheet) => sheet.slug === slug);
 
-export async function generateMetadata({ params: { locale, slug } }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale, slug } = await params;
   const sheet = findSheet(slug);
   if (!sheet) return {};
   const t = await getTranslations({ locale, namespace: 'Travel' });
@@ -27,7 +28,8 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   });
 }
 
-export default async function CheatSheetPage({ params: { locale, slug } }: Props) {
+export default async function CheatSheetPage({ params }: Props) {
+  const { locale, slug } = await params;
   setRequestLocale(locale);
   const sheet = findSheet(slug);
   if (!sheet) notFound();

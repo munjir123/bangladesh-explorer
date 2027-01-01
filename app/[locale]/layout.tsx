@@ -8,7 +8,7 @@ import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { OfflineNotice } from '@/components/offline/OfflineNotice';
 import { ServiceWorker } from '@/components/offline/ServiceWorker';
-import { routing, type Locale } from '@/i18n/routing';
+import { routing } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/site';
 import '../globals.css';
 
@@ -23,7 +23,7 @@ const display = Tiro_Bangla({
   variable: '--font-display',
 });
 
-type Props = { children: React.ReactNode; params: { locale: Locale } };
+type Props = { children: React.ReactNode; params: Promise<{ locale: string }> };
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -37,7 +37,9 @@ export const viewport: Viewport = {
   ],
 };
 
-export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) return {};
   const t = await getTranslations({ locale, namespace: 'Site' });
   return {
     metadataBase: new URL(SITE_URL),
@@ -52,7 +54,8 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   };
 }
 
-export default async function LocaleLayout({ children, params: { locale } }: Props) {
+export default async function LocaleLayout({ children, params }: Props) {
+  const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const t = await getTranslations('Nav');

@@ -7,9 +7,10 @@ import { localName } from '@/lib/format';
 import { toSilhouette } from '@/lib/geo';
 import { pageMetadata } from '@/lib/site';
 
-type Props = { params: { locale: Locale } };
+type Props = { params: Promise<{ locale: Locale }> };
 
-export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Quiz.districts' });
   return pageMetadata(locale, '/quiz/districts', {
     title: t('title'),
@@ -17,7 +18,8 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   });
 }
 
-export default async function DistrictQuizPage({ params: { locale } }: Props) {
+export default async function DistrictQuizPage({ params }: Props) {
+  const { locale } = await params;
   setRequestLocale(locale);
   const { features } = await getBoundaries('districts.geojson');
   const outlines = new Map(features.map(({ properties, geometry }) => [properties.id, geometry]));

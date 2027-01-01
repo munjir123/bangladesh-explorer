@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { GITHUB_URL } from '@/lib/site';
 import { LanguageSwitcher } from './LanguageSwitcher';
@@ -21,9 +21,9 @@ const itemClass = 'flex min-h-11 items-center rounded px-3 font-medium hover:tex
 export function Header() {
   const t = useTranslations();
   const pathname = usePathname();
-  const [isOpen, setIsOpen] = useState(false);
-
-  useEffect(() => setIsOpen(false), [pathname]);
+  // Remembers the page on which the menu was opened, so that going to another page closes it.
+  const [openOn, setOpenOn] = useState<string | null>(null);
+  const isOpen = openOn === pathname;
 
   return (
     <header className="relative z-50 border-b border-line bg-surface print:hidden">
@@ -67,7 +67,7 @@ export function Header() {
           aria-expanded={isOpen}
           aria-controls="main-nav"
           aria-label={t(isOpen ? 'Nav.closeMenu' : 'Nav.openMenu')}
-          onClick={() => setIsOpen((open) => !open)}
+          onClick={() => setOpenOn(isOpen ? null : pathname)}
           className="grid size-11 place-items-center rounded lg:hidden"
         >
           <svg aria-hidden viewBox="0 0 24 24" className="size-6 stroke-current stroke-2">

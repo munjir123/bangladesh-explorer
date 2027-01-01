@@ -6,14 +6,16 @@ import type { Locale } from '@/i18n/routing';
 import { getDivisionSummaries } from '@/lib/data';
 import { pageMetadata } from '@/lib/site';
 
-type Props = { params: { locale: Locale } };
+type Props = { params: Promise<{ locale: Locale }> };
 
-export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Map' });
   return pageMetadata(locale, '/map', { title: t('title'), description: t('description') });
 }
 
-export default async function MapPage({ params: { locale } }: Props) {
+export default async function MapPage({ params }: Props) {
+  const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('Map');
 

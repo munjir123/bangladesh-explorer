@@ -30,7 +30,7 @@ This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned
 
 ## Getting started
 
-You need Node.js 18.18 or newer. No API keys are required.
+You need Node.js 20.9 or newer. No API keys are required.
 
 ```bash
 git clone https://github.com/munjir123/bangladesh-explorer.git
@@ -54,11 +54,7 @@ Open <http://localhost:3000>. To change the site address or GitHub links, copy `
 
 ## Tech stack
 
-Next.js 14 (App Router), TypeScript, Tailwind CSS, Leaflet with react-leaflet, next-intl, Zustand.
-
-> **Before a large launch, upgrade Next.js.** Version 14 no longer receives security fixes, and
-> `npm audit` lists known advisories. This app uses few of the affected features and turns off the
-> image optimizer, but moving to the current major version is the real fix.
+Next.js 16 (App Router), TypeScript, Tailwind CSS, Leaflet with react-leaflet, next-intl, Zustand.
 
 ## Project structure
 

@@ -5,10 +5,12 @@ import { CHEAT_SHEETS } from './cheat-sheet-files.mjs';
 const root = new URL('../', import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), 'utf8');
 
+const { polyfillFiles } = JSON.parse(read('.next/build-manifest.json'));
 const staticFiles = readdirSync(new URL('.next/static/', root), { recursive: true })
   .map((file) => file.replaceAll('\\', '/'))
+  .filter((file) => /\.(js|css|woff2|png)$/.test(file))
   // Every browser that has service workers can do without the polyfills.
-  .filter((file) => /\.(js|css|woff2|png)$/.test(file) && !file.includes('polyfills-'))
+  .filter((file) => !polyfillFiles.includes(`static/${file}`))
   .map((file) => encodeURI(`/_next/static/${file}`));
 const boundaries = readdirSync(new URL('data/geojson/', root)).map((file) => `/geojson/${file}`);
 

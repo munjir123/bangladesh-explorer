@@ -12,8 +12,9 @@ export function generateStaticParams() {
   return GEOJSON_FILES.map((file) => ({ file }));
 }
 
-export async function GET(_request: Request, { params }: { params: { file: string } }) {
-  const file = GEOJSON_FILES.find((name) => name === params.file);
+export async function GET(_request: Request, { params }: { params: Promise<{ file: string }> }) {
+  const { file: requested } = await params;
+  const file = GEOJSON_FILES.find((name) => name === requested);
   if (!file) return new Response('Not found', { status: 404 });
   return new Response(await readGeojson(file), {
     headers: {

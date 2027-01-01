@@ -10,7 +10,6 @@ export function useBoundaries(url: string | null) {
   useEffect(() => {
     if (!url) return;
     const controller = new AbortController();
-    setFailed(false);
     fetch(url, { signal: controller.signal })
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -23,6 +22,9 @@ export function useBoundaries(url: string | null) {
     return () => controller.abort();
   }, [url, attempt]);
 
-  const retry = useCallback(() => setAttempt((count) => count + 1), []);
+  const retry = useCallback(() => {
+    setFailed(false);
+    setAttempt((count) => count + 1);
+  }, []);
   return { data, failed, retry };
 }

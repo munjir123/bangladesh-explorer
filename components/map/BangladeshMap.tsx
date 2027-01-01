@@ -93,9 +93,7 @@ export default function BangladeshMap({ divisionId, districtId, onSelect }: Prop
 
   // Districts are a larger file, so they are only fetched once a division is opened.
   const [needsDistricts, setNeedsDistricts] = useState(false);
-  useEffect(() => {
-    if (divisionId) setNeedsDistricts(true);
-  }, [divisionId]);
+  if (divisionId && !needsDistricts) setNeedsDistricts(true);
   const districts = useBoundaries(needsDistricts ? DISTRICTS_URL : null);
 
   const openDistricts = useMemo(

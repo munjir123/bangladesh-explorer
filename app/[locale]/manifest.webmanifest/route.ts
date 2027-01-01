@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
+import { hasLocale } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
-import { routing, type Locale } from '@/i18n/routing';
+import { routing } from '@/i18n/routing';
 
 /** Lets people install the site as an app, which then opens in the language they installed. */
 export const dynamic = 'force-static';
@@ -10,8 +11,9 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export async function GET(_request: Request, { params }: { params: { locale: Locale } }) {
-  const { locale } = params;
+export async function GET(_request: Request, { params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) return new Response('Not found', { status: 404 });
   const t = await getTranslations({ locale, namespace: 'Site' });
   const manifest: MetadataRoute.Manifest = {
     id: '/',

@@ -7,14 +7,16 @@ import { divisionColor } from '@/lib/division-colors';
 import { formatNumber, localName } from '@/lib/format';
 import { pageMetadata } from '@/lib/site';
 
-type Props = { params: { locale: Locale } };
+type Props = { params: Promise<{ locale: Locale }> };
 
-export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Explore' });
   return pageMetadata(locale, '/explore', { title: t('title'), description: t('description') });
 }
 
-export default async function ExplorePage({ params: { locale } }: Props) {
+export default async function ExplorePage({ params }: Props) {
+  const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('Explore');
 

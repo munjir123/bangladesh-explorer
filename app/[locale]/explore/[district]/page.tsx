@@ -11,7 +11,7 @@ import { neighbourIds } from '@/lib/geo';
 import { correctionUrl, pageMetadata } from '@/lib/site';
 import { CHEAT_SHEETS } from '@/lib/travel';
 
-type Props = { params: { locale: Locale; district: string } };
+type Props = { params: Promise<{ locale: Locale; district: string }> };
 
 export function generateStaticParams() {
   return getDistrictPages().map(({ district }) => ({ district: district.slug }));
@@ -21,7 +21,7 @@ const findPage = (slug: string) =>
   getDistrictPages().find(({ district }) => district.slug === slug);
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale, district: slug } = params;
+  const { locale, district: slug } = await params;
   const page = findPage(slug);
   if (!page) return {};
   const t = await getTranslations({ locale, namespace: 'District' });
@@ -38,7 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // TODO(roadmap): 3D terrain, rivers, famous food and the printable worksheet for a district
 // belong on this page.
-export default async function DistrictPage({ params: { locale, district: slug } }: Props) {
+export default async function DistrictPage({ params }: Props) {
+  const { locale, district: slug } = await params;
   setRequestLocale(locale);
   const page = findPage(slug);
   if (!page) notFound();

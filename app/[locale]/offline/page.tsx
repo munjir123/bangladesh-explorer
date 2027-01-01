@@ -4,15 +4,17 @@ import { RetryButton } from '@/components/offline/RetryButton';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 
-type Props = { params: { locale: Locale } };
+type Props = { params: Promise<{ locale: Locale }> };
 
-export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Offline' });
   return { title: t('title'), robots: { index: false } };
 }
 
 /** scripts/service-worker.js shows this in place of a page that was not saved. */
-export default async function OfflinePage({ params: { locale } }: Props) {
+export default async function OfflinePage({ params }: Props) {
+  const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
   return (
