@@ -1,6 +1,7 @@
 {
   "Site": {
     "name": "Bangladesh Explorer",
+    "shortName": "BD Explorer",
     "description": "An open-source, bilingual map and geography library for Bangladesh."
   },
   "Nav": {
@@ -134,11 +135,19 @@
     "report": "Report an issue",
     "data": "Open map data (GeoJSON)",
     "credit": "Boundaries: Bangladesh Bureau of Statistics and UN OCHA, CC BY 3.0 IGO. Code: MIT licence.",
-    "label": "Footer"
+    "label": "Footer",
+    "offline": "The map, quizzes and cheat-sheets also work offline after your first visit. To install the site as an app, choose “Add to home screen” in your browser menu."
   },
   "NotFound": {
     "title": "This page is off the map",
     "body": "The address may have changed, or the page may not exist yet.",
     "home": "Go to the home page"
+  },
+  "Offline": {
+    "notice": "You are offline. Pages saved on this device still work.",
+    "title": "You are offline",
+    "body": "This page is not saved on your device. The map, travel cheat-sheets and quizzes may still open.",
+    "retry": "Try again",
+    "downloads": "Downloads need a connection. You can read the whole cheat-sheet below without one."
   }
 }

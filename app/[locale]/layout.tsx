@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Hind_Siliguri, Tiro_Bangla } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
@@ -6,6 +6,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ThemeProvider } from 'next-themes';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
+import { OfflineNotice } from '@/components/offline/OfflineNotice';
+import { ServiceWorker } from '@/components/offline/ServiceWorker';
 import { routing, type Locale } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/site';
 import '../globals.css';
@@ -27,12 +29,21 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
+/** Colours the browser bar like the header. */
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#142621' },
+  ],
+};
+
 export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'Site' });
   return {
     metadataBase: new URL(SITE_URL),
     title: { default: t('name'), template: `%s | ${t('name')}` },
     description: t('description'),
+    manifest: `/${locale}/manifest.webmanifest`,
     openGraph: {
       siteName: t('name'),
       locale: locale === 'bn' ? 'bn_BD' : 'en_US',
@@ -59,10 +70,12 @@ export default async function LocaleLayout({ children, params: { locale } }: Pro
               {t('skip')}
             </a>
             <Header />
+            <OfflineNotice />
             <main id="content" className="flex-1">
               {children}
             </main>
             <Footer />
+            <ServiceWorker />
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

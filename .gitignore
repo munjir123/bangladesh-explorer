@@ -19,3 +19,6 @@ next-env.d.ts
 *.pem
 *.log
 /coverage
+
+# written by scripts/build-service-worker.mjs
+/public/sw.js

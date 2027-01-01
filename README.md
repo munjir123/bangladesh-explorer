@@ -23,6 +23,8 @@ An open-source, bilingual (Bangla and English) interactive map and geography pla
   outlines of divisions and districts
 - **Travel cheat-sheets** for nine destinations, from Cox's Bazar to Paharpur: route, steps,
   typical fares and emergency numbers on one page, free as PDF and JPG in both languages.
+- **Works offline** after the first visit, and can be installed as an app: map, quizzes, cheat-sheets and
+  every other page you opened
 
 This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned.
 
@@ -76,6 +78,13 @@ docs/             Screenshots
 Places to plug in your own data or keys are marked `REPLACE` in the code, and planned features are
 marked `TODO(roadmap)`.
 
+### Offline use
+
+`npm run build` also writes `public/sw.js` from `scripts/service-worker.js`. It saves the main pages in
+the visitor's language (about 1.3 MB) unless their browser asks to save data. List new pages that should
+always work offline in `scripts/build-service-worker.mjs`. It is not active in `npm run dev`. Street
+map tiles are not saved, because OpenStreetMap does not allow bulk downloads.
+
 ## Deploying to Vercel
 
 **From the Vercel dashboard:** import the repository at <https://vercel.com/new>. No settings are
@@ -115,7 +124,7 @@ Unticked items are not built yet. Contributions are welcome.
 
 - [x] Downloadable travel cheat-sheets (nine destinations so far)
 - [ ] Downloadable 3D Atlas e-book
-- [ ] Offline support (PWA)
+- [x] Offline support (PWA)
 - [ ] Hidden gems, community photos and custom map skins, with moderation
 
 **Experimental**

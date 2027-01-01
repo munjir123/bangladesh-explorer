@@ -46,7 +46,8 @@ export function Footer() {
             {t('Footer.badge')}
           </a>
         </div>
-        <p className="mt-4 text-sm text-muted">{t('Footer.credit')}</p>
+        <p className="mt-4 text-sm">{t('Footer.offline')}</p>
+        <p className="mt-2 text-sm text-muted">{t('Footer.credit')}</p>
       </div>
     </footer>
   );

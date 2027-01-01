@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { CheatSheetView } from '@/components/travel/CheatSheetView';
+import { DownloadButtons } from '@/components/travel/DownloadButtons';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { correctionUrl, pageMetadata } from '@/lib/site';
@@ -31,7 +32,6 @@ export default async function CheatSheetPage({ params: { locale, slug } }: Props
   const sheet = findSheet(slug);
   if (!sheet) notFound();
   const t = await getTranslations('Travel');
-  const file = `/cheat-sheets/${slug}-${locale}`;
   const sources = [
     ...sheet.sources.map((source) => ({ ...source, lang: 'en' })),
     ...EMERGENCY_NUMBERS.map(({ label, source }) => ({
@@ -48,15 +48,7 @@ export default async function CheatSheetPage({ params: { locale, slug } }: Props
           <span aria-hidden>←&nbsp;</span>
           {t('back')}
         </Link>
-        <div className="mt-2 flex flex-wrap gap-3">
-          <a href={`${file}.pdf`} download className="btn-primary">
-            {t('downloadPdf')}
-          </a>
-          <a href={`${file}.jpg`} download className="btn-quiet">
-            {t('downloadJpg')}
-          </a>
-        </div>
-        <p className="mt-2 text-sm text-muted">{t('otherLanguage')}</p>
+        <DownloadButtons file={`/cheat-sheets/${slug}-${locale}`} />
       </div>
 
       <CheatSheetView sheet={sheet} locale={locale} />
