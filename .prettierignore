@@ -1,0 +1,5 @@
+.next
+node_modules
+package-lock.json
+# Generated one-record-per-line by scripts/import-admin-data.mjs
+data

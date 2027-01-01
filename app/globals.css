@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --paper: 241 246 242;
+    --surface: 255 255 255;
+    --ink: 18 42 35;
+    --muted: 78 100 92;
+    --line: 205 218 210;
+    --river: 205 226 230;
+    --leaf: 11 104 78;
+    --on-leaf: 255 255 255;
+    --alta: 184 42 48;
+    color-scheme: light;
+  }
+
+  .dark {
+    --paper: 12 25 22;
+    --surface: 20 38 33;
+    --ink: 231 240 234;
+    --muted: 158 180 170;
+    --line: 45 70 62;
+    --river: 22 50 56;
+    --leaf: 110 200 160;
+    --on-leaf: 8 32 24;
+    --alta: 245 130 125;
+    color-scheme: dark;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-alta;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md px-5 py-2 font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-leaf text-on-leaf hover:bg-leaf/85;
+  }
+  .btn-quiet {
+    @apply btn border border-line bg-surface text-ink hover:border-leaf;
+  }
+
+  /* Running stitch, as on a nakshi kantha quilt: used wherever one area meets another. */
+  .stitch {
+    @apply border-dashed border-leaf/40;
+  }
+}
+
+/* Leaflet. Its own stylesheet loads later, so these selectors are deliberately more specific. */
+.leaflet-container.leaflet-container {
+  @apply bg-river font-sans;
+}
+.dark .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) saturate(0.6) brightness(0.95) contrast(0.85);
+}
+.dark .leaflet-container .leaflet-bar a,
+.dark .leaflet-container .leaflet-control-attribution {
+  @apply border-line bg-surface text-ink;
+}
+.dark .leaflet-container .leaflet-control-attribution a {
+  @apply text-leaf;
+}
+.division-label {
+  @apply !flex items-center justify-center whitespace-nowrap text-sm font-semibold text-ink;
+  text-shadow:
+    0 0 3px rgb(var(--surface)),
+    0 0 3px rgb(var(--surface)),
+    0 0 6px rgb(var(--surface));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

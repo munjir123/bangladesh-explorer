@@ -1,1 +1,124 @@
-# bangladesh-explorer
+# Bangladesh Explorer · বাংলাদেশ এক্সপ্লোরার
+
+An open-source, bilingual (Bangla and English) interactive map and geography platform for Bangladesh.
+
+বাংলাদেশের মানচিত্র ও ভূগোলের উন্মুক্ত, দ্বিভাষিক প্ল্যাটফর্ম।
+
+| Home (বাংলা)                                | Map                                           |
+| ------------------------------------------- | --------------------------------------------- |
+| ![Home page](docs/screenshots/home.jpg)     | ![Division details](docs/screenshots/map.jpg) |
+| **Dark mode**                               | **Quiz**                                      |
+| ![Dark mode](docs/screenshots/map-dark.jpg) | ![Outline quiz](docs/screenshots/quiz.jpg)    |
+
+## What works today
+
+- Interactive map of all eight divisions with real boundaries, details and shareable links
+- Directory of all 64 districts
+- "Guess the division from its outline" quiz with score tracking
+- Bangla by default, with an English switch, Bangla numerals and dark mode
+- Open data: names and codes for divisions, districts, upazilas and unions, plus division GeoJSON
+
+This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned.
+
+## Getting started
+
+You need Node.js 18.18 or newer. No API keys are required.
+
+```bash
+npm install
+npm run dev
+```
+
+Open <http://localhost:3000>. To change the site address or GitHub links, copy `.env.example` to
+`.env.local`.
+
+| Command                 | Purpose                                   |
+| ----------------------- | ----------------------------------------- |
+| `npm run dev`           | Development server                        |
+| `npm run build`         | Production build (`npm start` to run it)  |
+| `npm run lint`          | ESLint                                    |
+| `npm run typecheck`     | TypeScript                                |
+| `npm run format`        | Format with Prettier                      |
+| `npm run data:validate` | Check data files and translations         |
+| `npm run data:import`   | Rebuild the data from its official source |
+
+## Tech stack
+
+Next.js 14 (App Router), TypeScript, Tailwind CSS, Leaflet with react-leaflet, next-intl, Zustand.
+
+> **Before a large launch, upgrade Next.js.** Version 14 no longer receives security fixes, and
+> `npm audit` lists known advisories. This app uses few of the affected features and turns off the
+> image optimizer, but moving to the current major version is the real fix.
+
+## Project structure
+
+```text
+app/[locale]/     Pages: home, map, explore, quiz, blog
+app/geojson/      Publishes data/geojson at /geojson/<file>
+components/       layout/, map/ and quiz/ components
+data/             Open data and its sources (see data/README.md)
+i18n/             Language routing
+lib/              Types, data access, geometry helpers, Zustand stores
+messages/         Interface text: bn.json, en.json
+scripts/          Data import and validation
+docs/             Screenshots
+```
+
+Places to plug in your own data or keys are marked `REPLACE` in the code, and planned features are
+marked `TODO(roadmap)`.
+
+## Deploying to Vercel
+
+**From the Vercel dashboard:** import the repository at <https://vercel.com/new>. No settings are
+needed, and every push is deployed.
+
+**With GitHub Actions:** add the secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`. The
+[workflow](.github/workflows/deploy.yml) explains where to find them. Use one method, not both.
+
+In Vercel, set `NEXT_PUBLIC_GITHUB_URL` to your repository, and `NEXT_PUBLIC_SITE_URL` if you use your
+own domain. The OpenStreetMap tiles suit light traffic; switch to a hosted tile provider in
+`components/map/BangladeshMap.tsx` as the site grows.
+
+## Roadmap
+
+None of these are built yet. Contributions are welcome.
+
+**Maps and data**
+
+- [ ] District, upazila, union and thana boundaries, with a page for each
+- [ ] Topic maps: rivers, climate, disasters, population density, air quality, traffic, railways
+- [ ] 3D terrain per district (Three.js or deck.gl)
+- [ ] Live weather, flood and air-quality layers
+- [ ] Compare two districts, historical boundaries, river animation
+- [ ] Satellite time-lapse
+- [ ] Public REST API and embeddable map widget
+
+**Learning and play**
+
+- [ ] More quizzes: map puzzle, farthest district, daily challenge
+- [ ] Explorer passport, badges and a shareable journey map
+- [ ] Real-time multiplayer quiz battles
+- [ ] Story mode, lesson packs, printable worksheets and classroom mode
+
+**Travel and community**
+
+- [ ] Downloadable travel cheat-sheets and 3D Atlas e-book
+- [ ] Offline support (PWA)
+- [ ] Hidden gems, community photos and custom map skins, with moderation
+
+**Experimental**
+
+- [ ] AI trip planner and "ask about this place"
+- [ ] AR preview and WebXR / VR atlas
+- [ ] Voice-guided tours and map sonification
+
+## Contributing
+
+Data corrections, translations, new maps and code are all welcome. Start with
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+Code is released under the [MIT licence](LICENSE). Data keeps its own licence: boundaries are from the
+Bangladesh Bureau of Statistics and UN OCHA under CC BY 3.0 IGO. See [data/README.md](data/README.md).
+Background map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).

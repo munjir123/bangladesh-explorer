@@ -1,0 +1,59 @@
+# Checks every push and pull request, then deploys `main` to Vercel.
+#
+# REQUIRED SECRETS (Settings > Secrets and variables > Actions):
+#   VERCEL_TOKEN       https://vercel.com/account/tokens
+#   VERCEL_ORG_ID      \ run `npx vercel link` in this folder, then copy both
+#   VERCEL_PROJECT_ID  / values from .vercel/project.json
+#
+# Until they are added, the checks still run and the deploy step is skipped.
+# If you connect the repository in the Vercel dashboard instead, Vercel deploys on its own:
+# leave the secrets unset, or every push will be deployed twice.
+name: CI and deploy
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data:validate
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+
+  deploy:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - if: env.VERCEL_TOKEN == ''
+        run: echo "::notice::VERCEL_TOKEN is not set, so deployment was skipped."
+      - if: env.VERCEL_TOKEN != ''
+        uses: actions/checkout@v7
+      - if: env.VERCEL_TOKEN != ''
+        # Pinned to the v42.3.0 commit because this third-party action receives your token.
+        uses: amondnet/vercel-action@de09aeac2ace6599ec9b11ef87558759a496bac4
+        with:
+          vercel-token: ${{ secrets.VERCEL_TOKEN }}
+          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          target: production
+          github-comment: false

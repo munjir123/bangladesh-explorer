@@ -1,0 +1,87 @@
+{
+  "Site": {
+    "name": "Bangladesh Explorer",
+    "description": "An open-source, bilingual map and geography library for Bangladesh."
+  },
+  "Nav": {
+    "label": "Main",
+    "home": "Home",
+    "map": "Map",
+    "explore": "Explore",
+    "quiz": "Quiz",
+    "blog": "Blog",
+    "github": "GitHub",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content",
+    "switchLanguage": "বাংলা",
+    "toggleTheme": "Switch between light and dark"
+  },
+  "Home": {
+    "title": "Get to know Bangladesh, one division at a time",
+    "tagline": "Maps, names and numbers for every part of the country, in Bangla and English. Free to use, and open for anyone to improve.",
+    "cta": "Explore the Map",
+    "quizCta": "Try the outline quiz",
+    "mapLabel": "Map of the eight divisions of Bangladesh. Choose one to open it on the interactive map."
+  },
+  "Map": {
+    "title": "Interactive map",
+    "description": "Explore the eight divisions of Bangladesh on an interactive map.",
+    "divisions": "Divisions",
+    "hint": "Choose a division from the list or the map.",
+    "regionLabel": "Interactive map of Bangladesh. The division list offers the same choices for keyboard and screen-reader users.",
+    "loading": "Loading map…",
+    "error": "The boundaries could not be loaded. Check your connection and try again.",
+    "retry": "Try again",
+    "close": "Back to all divisions",
+    "population": "Population",
+    "area": "Area",
+    "areaValue": "{value} km²",
+    "districtCount": "Districts",
+    "districts": "Districts in this division",
+    "statsNote": "Sample figures: BBS Census 2022, preliminary count.",
+    "correction": "Suggest a correction",
+    "boundaryCredit": "Boundaries: BBS / UN OCHA (CC BY-IGO)"
+  },
+  "Explore": {
+    "title": "Divisions and districts",
+    "description": "All 64 districts of Bangladesh, grouped by their eight divisions.",
+    "count": "{count, plural, one {{value} district} other {{value} districts}}",
+    "open": "Show {name} on the map"
+  },
+  "Quiz": {
+    "title": "Guess the division",
+    "description": "Can you recognise a division of Bangladesh from its outline alone?",
+    "question": "Which division has this outline?",
+    "round": "Outline {current} of {total}",
+    "score": "Score: {score}",
+    "silhouette": "Outline of a division",
+    "correct": "Correct, this is {name}.",
+    "wrong": "Not quite. This is {name}.",
+    "next": "Next outline",
+    "finish": "See your score",
+    "resultTitle": "You got {score} out of {total}",
+    "again": "Play again",
+    "study": "Study the map"
+  },
+  "Blog": {
+    "title": "Blog",
+    "description": "Stories about the maps, places and geography of Bangladesh.",
+    "empty": "No posts yet",
+    "emptyBody": "Map stories and geography explainers will appear here. Want to write the first one?",
+    "contribute": "Propose a post on GitHub"
+  },
+  "Footer": {
+    "badge": "Open Source on GitHub",
+    "contribute": "Contribute",
+    "report": "Report an issue",
+    "data": "Download division boundaries (GeoJSON)",
+    "credit": "Boundaries: Bangladesh Bureau of Statistics and UN OCHA, CC BY 3.0 IGO. Code: MIT licence.",
+    "label": "Footer"
+  },
+  "NotFound": {
+    "title": "This page is off the map",
+    "body": "The address may have changed, or the page may not exist yet.",
+    "home": "Go to the home page"
+  }
+}

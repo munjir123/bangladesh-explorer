@@ -1,0 +1,10 @@
+[
+{"id":"BD10","level":"division","code":"BD10","name_bn":"বরিশাল","name_en":"Barishal","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD20","level":"division","code":"BD20","name_bn":"চট্টগ্রাম","name_en":"Chattogram","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD30","level":"division","code":"BD30","name_bn":"ঢাকা","name_en":"Dhaka","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD40","level":"division","code":"BD40","name_bn":"খুলনা","name_en":"Khulna","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD45","level":"division","code":"BD45","name_bn":"ময়মনসিংহ","name_en":"Mymensingh","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD50","level":"division","code":"BD50","name_bn":"রাজশাহী","name_en":"Rajshahi","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD55","level":"division","code":"BD55","name_bn":"রংপুর","name_en":"Rangpur","parent_id":null,"geojson_path":"/geojson/divisions.geojson"},
+{"id":"BD60","level":"division","code":"BD60","name_bn":"সিলেট","name_en":"Sylhet","parent_id":null,"geojson_path":"/geojson/divisions.geojson"}
+]

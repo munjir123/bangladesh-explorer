@@ -1,0 +1,14 @@
+{
+  "source": "Bangladesh Bureau of Statistics, Population and Housing Census 2022 (preliminary count)",
+  "note": "Sample values: replace with the adjusted final census figures when you move to a database.",
+  "divisions": {
+    "BD10": { "population": 9100102, "area_km2": 13225 },
+    "BD20": { "population": 33202326, "area_km2": 33909 },
+    "BD30": { "population": 44215107, "area_km2": 20594 },
+    "BD40": { "population": 17416645, "area_km2": 22284 },
+    "BD45": { "population": 12225498, "area_km2": 10584 },
+    "BD50": { "population": 20353119, "area_km2": 18153 },
+    "BD55": { "population": 17610956, "area_km2": 16185 },
+    "BD60": { "population": 11034863, "area_km2": 12635 }
+  }
+}

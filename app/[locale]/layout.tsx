@@ -1,0 +1,71 @@
+import type { Metadata } from 'next';
+import { Hind_Siliguri, Tiro_Bangla } from 'next/font/google';
+import { notFound } from 'next/navigation';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { ThemeProvider } from 'next-themes';
+import { Footer } from '@/components/layout/Footer';
+import { Header } from '@/components/layout/Header';
+import { routing, type Locale } from '@/i18n/routing';
+import { SITE_URL } from '@/lib/site';
+import '../globals.css';
+
+const sans = Hind_Siliguri({
+  subsets: ['bengali', 'latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-sans',
+});
+const display = Tiro_Bangla({
+  subsets: ['bengali', 'latin'],
+  weight: '400',
+  variable: '--font-display',
+});
+
+type Props = { children: React.ReactNode; params: { locale: Locale } };
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: 'Site' });
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: t('name'), template: `%s | ${t('name')}` },
+    description: t('description'),
+    openGraph: {
+      siteName: t('name'),
+      locale: locale === 'bn' ? 'bn_BD' : 'en_US',
+      type: 'website',
+    },
+  };
+}
+
+export default async function LocaleLayout({ children, params: { locale } }: Props) {
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+  const t = await getTranslations('Nav');
+
+  return (
+    // next-themes sets the class before hydration, hence suppressHydrationWarning.
+    <html lang={locale} className={`${sans.variable} ${display.variable}`} suppressHydrationWarning>
+      <body className="flex min-h-dvh flex-col bg-paper font-sans text-ink antialiased">
+        <ThemeProvider attribute="class" disableTransitionOnChange>
+          <NextIntlClientProvider>
+            <a
+              href="#content"
+              className="sr-only z-[2000] bg-surface px-4 py-2 focus:not-sr-only focus:absolute"
+            >
+              {t('skip')}
+            </a>
+            <Header />
+            <main id="content" className="flex-1">
+              {children}
+            </main>
+            <Footer />
+          </NextIntlClientProvider>
+        </ThemeProvider>
+      </body>
+    </html>
+  );
+}
