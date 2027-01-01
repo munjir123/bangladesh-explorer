@@ -37,12 +37,14 @@ export function Header() {
         >
           <ul className="flex flex-col lg:flex-row">
             {NAV.map(({ href, key }) => {
-              const isCurrent = pathname === href;
+              // Pages below a section, such as /explore/dhaka, keep that section highlighted.
+              const isCurrent =
+                pathname === href || (href !== '/' && pathname.startsWith(`${href}/`));
               return (
                 <li key={key}>
                   <Link
                     href={href}
-                    aria-current={isCurrent ? 'page' : undefined}
+                    aria-current={pathname === href ? 'page' : isCurrent || undefined}
                     className={`${itemClass} ${isCurrent ? 'text-leaf underline decoration-dashed decoration-2 underline-offset-8' : ''}`}
                   >
                     {t(`Nav.${key}`)}

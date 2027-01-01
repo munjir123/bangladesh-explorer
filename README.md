@@ -17,7 +17,7 @@ An open-source, bilingual (Bangla and English) interactive map and geography pla
 - Interactive map with real boundaries: open a division to see its districts, and a district to see
   its upazilas, with shareable links
 - A page for each of the 64 districts, with its map, upazilas and neighbouring districts
-- "Guess the division from its outline" quiz with score tracking
+- Outline quizzes with score tracking: all eight divisions, or ten of the 64 districts with hints
 - Bangla by default, with an English switch, Bangla numerals and dark mode
 - Open data: names and codes for divisions, districts, upazilas and unions, plus GeoJSON
   outlines of divisions and districts

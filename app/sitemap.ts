@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/map',
     '/explore',
     '/quiz',
+    '/quiz/districts',
     '/blog',
     ...getDistrictPages().map(({ district }) => `/explore/${district.slug}`),
   ];

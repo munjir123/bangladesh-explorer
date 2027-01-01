@@ -1,5 +1,6 @@
 import type { Polygon, MultiPolygon, Position } from 'geojson';
 import polylabel from 'polylabel';
+import { SILHOUETTE_SIZE } from './quiz';
 import type { BoundaryCollection } from './types';
 
 type Area = Polygon | MultiPolygon;
@@ -109,4 +110,9 @@ export function separateLabels<T extends Label>(labels: T[], fontSize: number): 
     placed.push({ ...label, y: label.y + step });
   }
   return placed;
+}
+
+/** One area on its own, filling the square in which quiz outlines are drawn. */
+export function toSilhouette(geometry: Area): string {
+  return toSvgPath(geometry, fitProjection([geometry], SILHOUETTE_SIZE, SILHOUETTE_SIZE, 10));
 }

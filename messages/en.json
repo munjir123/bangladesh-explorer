@@ -67,19 +67,33 @@
     "back": "All districts"
   },
   "Quiz": {
-    "title": "Guess the division",
-    "description": "Can you recognise a division of Bangladesh from its outline alone?",
-    "question": "Which division has this outline?",
+    "modeLabel": "Choose a quiz",
+    "divisions": {
+      "tab": "Divisions",
+      "title": "Guess the division",
+      "description": "Can you recognise a division of Bangladesh from its outline alone?",
+      "question": "Which division has this outline?",
+      "silhouette": "Outline of a division"
+    },
+    "districts": {
+      "tab": "Districts",
+      "title": "Guess the district",
+      "description": "Ten outlines picked from all 64 districts. How many can you name?",
+      "question": "Which district has this outline?",
+      "silhouette": "Outline of a district"
+    },
     "round": "Outline {current} of {total}",
     "score": "Score: {score}",
-    "silhouette": "Outline of a division",
     "correct": "Correct, this is {name}.",
     "wrong": "Not quite. This is {name}.",
     "next": "Next outline",
     "finish": "See your score",
     "resultTitle": "You got {score} out of {total}",
     "again": "Play again",
-    "study": "Study the map"
+    "study": "Study the map",
+    "hint": "Show a hint",
+    "hintText": "Hint: it is in {division} Division.",
+    "learn": "Explore {name}"
   },
   "Blog": {
     "title": "Blog",

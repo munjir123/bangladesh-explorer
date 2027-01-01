@@ -1,3 +1,8 @@
+export type QuizMode = 'divisions' | 'districts';
+
+/** Rounds per game. There are only eight divisions, so that quiz asks about all of them. */
+export const ROUNDS: Record<QuizMode, number> = { divisions: 8, districts: 10 };
+
 export interface QuizRound {
   answerId: string;
   choiceIds: string[];
@@ -18,9 +23,14 @@ export function shuffle<T>(items: readonly T[], random: () => number = Math.rand
   return result;
 }
 
-/** One round per place, in random order, each with one right and three wrong choices. */
-export function buildRounds(ids: readonly string[], random?: () => number): QuizRound[] {
-  return shuffle(ids, random).map((answerId) => {
+/** Picks `count` different places, each with one right and three wrong choices. */
+export function buildRounds(
+  ids: readonly string[],
+  count: number,
+  random?: () => number,
+): QuizRound[] {
+  const answers = shuffle(ids, random).slice(0, count);
+  return answers.map((answerId) => {
     const others = ids.filter((id) => id !== answerId);
     const wrong = shuffle(others, random).slice(0, CHOICES_PER_ROUND - 1);
     return { answerId, choiceIds: shuffle([answerId, ...wrong], random) };
