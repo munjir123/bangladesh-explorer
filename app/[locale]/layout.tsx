@@ -9,7 +9,7 @@ import { Header } from '@/components/layout/Header';
 import { OfflineNotice } from '@/components/offline/OfflineNotice';
 import { ServiceWorker } from '@/components/offline/ServiceWorker';
 import { routing } from '@/i18n/routing';
-import { SITE_URL } from '@/lib/site';
+import { BASE_PATH, SITE_URL } from '@/lib/site';
 import '../globals.css';
 
 const sans = Hind_Siliguri({
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     metadataBase: new URL(SITE_URL),
     title: { default: t('name'), template: `%s | ${t('name')}` },
     description: t('description'),
-    manifest: `/${locale}/manifest.webmanifest`,
+    manifest: `${BASE_PATH}/${locale}/manifest.webmanifest`,
     openGraph: {
       siteName: t('name'),
       locale: locale === 'bn' ? 'bn_BD' : 'en_US',

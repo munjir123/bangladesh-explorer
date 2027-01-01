@@ -12,6 +12,12 @@ export const SITE_URL =
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : 'http://localhost:3000');
 
+/** Folder the site is served from, or nothing. Next.js adds it to <Link>, but not to other URLs. */
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+/** Set for the static build only; see next.config.mjs. */
+export const TRAILING_SLASH = process.env.NEXT_PUBLIC_TRAILING_SLASH ?? '';
+
 /** Opens the map-data issue template with the place already filled in. */
 export function correctionUrl(placeName: string): string {
   const query = new URLSearchParams({

@@ -6,7 +6,7 @@ const config = [
   ...next,
   ...typescript,
   prettier,
-  { ignores: ['.next/**', 'next-env.d.ts', 'public/sw.js'] },
+  { ignores: ['.next/**', 'out/**', 'next-env.d.ts', 'public/sw.js'] },
 ];
 
 export default config;

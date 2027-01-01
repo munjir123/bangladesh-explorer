@@ -78,10 +78,22 @@ marked `TODO(roadmap)`.
 
 `npm run build` also writes `public/sw.js` from `scripts/service-worker.js`. It saves the main pages in
 the visitor's language (about 1.3 MB) unless their browser asks to save data. List new pages that should
-always work offline in `scripts/build-service-worker.mjs`. It is not active in `npm run dev`. Street
+always work offline in `scripts/after-build.mjs`. It is not active in `npm run dev`. Street
 map tiles are not saved, because OpenStreetMap does not allow bulk downloads.
 
-## Deploying to Vercel
+## Deploying
+
+### GitHub Pages
+
+Choose **Settings → Pages → Source → GitHub Actions** once. Every push to `main` is then deployed by the
+[workflow](.github/workflows/deploy.yml), which builds plain files with `STATIC_EXPORT=1`. The address is
+`https://<owner>.github.io/<repository>/`. Future features that need a server, such as accounts, will not
+work on GitHub Pages.
+
+Links made with `Link` get the `/<repository>` folder by themselves. Put `BASE_PATH` from `lib/site.ts` in
+front of any other address, such as a file in `public/`.
+
+### Vercel
 
 **From the Vercel dashboard:** import the repository at <https://vercel.com/new>. No settings are
 needed, and every push is deployed.

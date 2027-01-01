@@ -5,7 +5,7 @@ import { CheatSheetView } from '@/components/travel/CheatSheetView';
 import { DownloadButtons } from '@/components/travel/DownloadButtons';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
-import { correctionUrl, pageMetadata } from '@/lib/site';
+import { BASE_PATH, correctionUrl, pageMetadata } from '@/lib/site';
 import { CHEAT_SHEETS, EMERGENCY_NUMBERS } from '@/lib/travel';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -50,7 +50,7 @@ export default async function CheatSheetPage({ params }: Props) {
           <span aria-hidden>←&nbsp;</span>
           {t('back')}
         </Link>
-        <DownloadButtons file={`/cheat-sheets/${slug}-${locale}`} />
+        <DownloadButtons file={`${BASE_PATH}/cheat-sheets/${slug}-${locale}`} />
       </div>
 
       <CheatSheetView sheet={sheet} locale={locale} />

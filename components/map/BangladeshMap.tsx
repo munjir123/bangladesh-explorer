@@ -8,6 +8,7 @@ import { GeoJSON, MapContainer, Marker, Pane, TileLayer, useMap } from 'react-le
 import { divisionColor } from '@/lib/division-colors';
 import { localName } from '@/lib/format';
 import { labelPoint } from '@/lib/geo';
+import { BASE_PATH } from '@/lib/site';
 import type { BoundaryCollection } from '@/lib/types';
 import { useBoundaries } from './use-boundaries';
 
@@ -23,8 +24,8 @@ const ZOOM = 7;
  *   - geoBoundaries: https://www.geoboundaries.org (open licences)
  *   - GADM: https://gadm.org (non-commercial; may not be redistributed in this repository)
  */
-const DIVISIONS_URL = '/geojson/divisions.geojson';
-const DISTRICTS_URL = '/geojson/districts.geojson';
+const DIVISIONS_URL = `${BASE_PATH}/geojson/divisions.geojson`;
+const DISTRICTS_URL = `${BASE_PATH}/geojson/districts.geojson`;
 
 /**
  * Background map. OpenStreetMap's free tiles are fine for development and light traffic

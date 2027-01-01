@@ -20,5 +20,5 @@ next-env.d.ts
 *.log
 /coverage
 
-# written by scripts/build-service-worker.mjs
+# written by scripts/after-build.mjs
 /public/sw.js
