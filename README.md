@@ -25,6 +25,8 @@ This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned
 You need Node.js 18.18 or newer. No API keys are required.
 
 ```bash
+git clone https://github.com/munjir123/bangladesh-explorer.git
+cd bangladesh-explorer
 npm install
 npm run dev
 ```
@@ -75,8 +77,8 @@ needed, and every push is deployed.
 **With GitHub Actions:** add the secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`. The
 [workflow](.github/workflows/deploy.yml) explains where to find them. Use one method, not both.
 
-In Vercel, set `NEXT_PUBLIC_GITHUB_URL` to your repository, and `NEXT_PUBLIC_SITE_URL` if you use your
-own domain. The OpenStreetMap tiles suit light traffic; switch to a hosted tile provider in
+If you use your own domain, set `NEXT_PUBLIC_SITE_URL` in Vercel. In a fork, also set
+`NEXT_PUBLIC_GITHUB_URL`. The OpenStreetMap tiles suit light traffic; switch to a hosted tile provider in
 `components/map/BangladeshMap.tsx` as the site grows.
 
 ## Roadmap

@@ -1,12 +1,9 @@
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 
-/**
- * REPLACE: set NEXT_PUBLIC_GITHUB_URL (see .env.example) or edit this fallback
- * once your repository exists.
- */
+/** Used by every GitHub link on the site. Forks can override it with NEXT_PUBLIC_GITHUB_URL. */
 export const GITHUB_URL =
-  process.env.NEXT_PUBLIC_GITHUB_URL ?? 'https://github.com/YOUR_USERNAME/bangladesh-explorer';
+  process.env.NEXT_PUBLIC_GITHUB_URL ?? 'https://github.com/munjir123/bangladesh-explorer';
 
 /** Vercel provides its production domain automatically; set NEXT_PUBLIC_SITE_URL for your own. */
 export const SITE_URL =
