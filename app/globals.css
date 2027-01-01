@@ -81,3 +81,27 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Travel cheat-sheets are turned into PDF and JPG files with these print styles. */
+@page {
+  size: A4;
+  margin: 10mm;
+}
+@media print {
+  :root,
+  .dark {
+    --paper: 255 255 255;
+    --surface: 255 255 255;
+    --ink: 18 42 35;
+    --muted: 64 84 77;
+    --line: 205 218 210;
+    --river: 205 226 230;
+    --leaf: 11 104 78;
+    --on-leaf: 255 255 255;
+    --alta: 184 42 48;
+    color-scheme: light;
+  }
+  * {
+    print-color-adjust: exact;
+  }
+}

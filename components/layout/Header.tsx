@@ -11,6 +11,7 @@ const NAV = [
   { href: '/', key: 'home' },
   { href: '/map', key: 'map' },
   { href: '/explore', key: 'explore' },
+  { href: '/travel', key: 'travel' },
   { href: '/quiz', key: 'quiz' },
   { href: '/blog', key: 'blog' },
 ] as const;
@@ -25,7 +26,7 @@ export function Header() {
   useEffect(() => setIsOpen(false), [pathname]);
 
   return (
-    <header className="relative z-50 border-b border-line bg-surface">
+    <header className="relative z-50 border-b border-line bg-surface print:hidden">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-1 px-4 sm:px-6">
         <Link href="/" className="mr-auto whitespace-nowrap font-display text-xl sm:text-2xl">
           {t('Site.name')}

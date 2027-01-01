@@ -7,7 +7,7 @@ const linkClass = 'inline-flex min-h-11 items-center hover:text-leaf';
 export function Footer() {
   const t = useTranslations();
   return (
-    <footer className="stitch border-t-2 bg-surface">
+    <footer className="stitch border-t-2 bg-surface print:hidden">
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
           <nav aria-label={t('Footer.label')}>

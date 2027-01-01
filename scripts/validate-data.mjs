@@ -2,7 +2,8 @@
  * Checks the files contributors edit by hand: /data and /messages.
  * Runs in CI; run it locally with `npm run data:validate`.
  */
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { CHEAT_SHEETS, contentHash, FORMATS, LOCALES } from './cheat-sheet-files.mjs';
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
 const errors = [];
@@ -50,6 +51,33 @@ for (const [level, file] of LEVELS.slice(0, 2)) {
     );
   }
 }
+
+const rendered = read('public/cheat-sheets/manifest.json');
+const checkTexts = (node, label) => {
+  if (!node || typeof node !== 'object') return;
+  if ('bn' in node || 'en' in node) check(node.bn && node.en, `${label}: text missing in bn or en`);
+  else for (const [key, value] of Object.entries(node)) checkTexts(value, `${label}.${key}`);
+};
+for (const slug of CHEAT_SHEETS) {
+  const sheet = read(`data/travel/${slug}.json`);
+  const label = `travel/${slug}.json`;
+  check(sheet.slug === slug, `${label}: slug must match the file name`);
+  check(ids.district.has(sheet.district_id), `${label}: unknown district ${sheet.district_id}`);
+  check(/^\d{4}-\d{2}-\d{2}$/.test(sheet.collected), `${label}: "collected" must be YYYY-MM-DD`);
+  check(sheet.sources.length > 0, `${label}: at least one source is needed`);
+  check(
+    sheet.fares.every(({ low, high }) => low > 0 && low <= high),
+    `${label}: a fare has low > high`,
+  );
+  checkTexts(sheet, label);
+  const files = LOCALES.flatMap((l) => FORMATS.map((f) => `public/cheat-sheets/${slug}-${l}.${f}`));
+  check(
+    rendered[slug] === contentHash(slug) &&
+      files.every((file) => existsSync(new URL(`../${file}`, import.meta.url))),
+    `${label}: the downloads are out of date, run "npm run cheat-sheets"`,
+  );
+}
+checkTexts(read('data/travel/emergency.json'), 'travel/emergency.json');
 
 const keys = (node, prefix = '') =>
   Object.entries(node).flatMap(([key, value]) =>

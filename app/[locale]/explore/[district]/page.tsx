@@ -9,6 +9,7 @@ import { divisionColor } from '@/lib/division-colors';
 import { formatNumber, localName } from '@/lib/format';
 import { neighbourIds } from '@/lib/geo';
 import { correctionUrl, pageMetadata } from '@/lib/site';
+import { CHEAT_SHEETS } from '@/lib/travel';
 
 type Props = { params: { locale: Locale; district: string } };
 
@@ -35,8 +36,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-// TODO(roadmap): 3D terrain, rivers, famous food, the travel cheat-sheet and the printable
-// worksheet for a district belong on this page.
+// TODO(roadmap): 3D terrain, rivers, famous food and the printable worksheet for a district
+// belong on this page.
 export default async function DistrictPage({ params: { locale, district: slug } }: Props) {
   setRequestLocale(locale);
   const page = findPage(slug);
@@ -45,6 +46,8 @@ export default async function DistrictPage({ params: { locale, district: slug } 
   const { district, division } = page;
   const t = await getTranslations('District');
   const tMap = await getTranslations('Map');
+  const tTravel = await getTranslations('Travel');
+  const cheatSheets = CHEAT_SHEETS.filter((sheet) => sheet.district_id === district.id);
   const boundaries = await getBoundaries('districts.geojson');
   const allDistricts = new Map(
     getDistrictPages().map((entry) => [entry.district.id, entry.district]),
@@ -86,12 +89,19 @@ export default async function DistrictPage({ params: { locale, district: slug } 
           <p className="mt-4 text-lg">
             {t('intro', { division: divisionName, count: count(division.districts.length) })}
           </p>
-          <Link
-            href={{ pathname: '/map', query: { district: district.id } }}
-            className="btn-primary mt-6"
-          >
-            {t('openMap')}
-          </Link>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href={{ pathname: '/map', query: { district: district.id } }}
+              className="btn-primary"
+            >
+              {t('openMap')}
+            </Link>
+            {cheatSheets.map((sheet) => (
+              <Link key={sheet.slug} href={`/travel/${sheet.slug}`} className="btn-quiet">
+                {tTravel('districtLink', { name: sheet.name[locale] })}
+              </Link>
+            ))}
+          </div>
 
           <h2 className="stitch mt-8 border-t-2 pt-6 font-display text-2xl">
             {t('upazilas', { count: count(district.upazilas.length) })}

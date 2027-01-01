@@ -21,6 +21,8 @@ An open-source, bilingual (Bangla and English) interactive map and geography pla
 - Bangla by default, with an English switch, Bangla numerals and dark mode
 - Open data: names and codes for divisions, districts, upazilas and unions, plus GeoJSON
   outlines of divisions and districts
+- **Travel cheat-sheets** for Cox's Bazar, Sreemangal and the Sundarbans: route, steps, typical
+  fares and emergency numbers on one page, free as PDF and JPG in both languages.
 
 This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned.
 
@@ -59,14 +61,15 @@ Next.js 14 (App Router), TypeScript, Tailwind CSS, Leaflet with react-leaflet, n
 ## Project structure
 
 ```text
-app/[locale]/     Pages: home, map, explore, quiz, blog
+app/[locale]/     Pages: home, map, explore, travel, quiz, blog
 app/geojson/      Publishes data/geojson at /geojson/<file>
-components/       layout/, map/ and quiz/ components
+components/       layout/, map/, quiz/ and travel/ components
 data/             Open data and its sources (see data/README.md)
 i18n/             Language routing
 lib/              Types, data access, geometry helpers, Zustand stores
 messages/         Interface text: bn.json, en.json
-scripts/          Data import and validation
+public/           Cheat-sheet downloads (PDF, JPG)
+scripts/          Data import, validation and cheat-sheet rendering
 docs/             Screenshots
 ```
 
@@ -110,7 +113,8 @@ Unticked items are not built yet. Contributions are welcome.
 
 **Travel and community**
 
-- [ ] Downloadable travel cheat-sheets and 3D Atlas e-book
+- [x] Downloadable travel cheat-sheets (three destinations so far)
+- [ ] Downloadable 3D Atlas e-book
 - [ ] Offline support (PWA)
 - [ ] Hidden gems, community photos and custom map skins, with moderation
 

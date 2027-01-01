@@ -1,0 +1,149 @@
+{
+  "slug": "sundarbans",
+  "district_id": "BD4001",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "সুন্দরবন (করমজল)",
+    "en": "Sundarbans (Karamjal)"
+  },
+  "summary": {
+    "bn": "মোংলা থেকে নৌকায় এক দিনে বিশ্বের সবচেয়ে বড় ম্যানগ্রোভ বন।",
+    "en": "The world’s largest mangrove forest, as a day trip by boat from Mongla."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "মোংলা",
+      "en": "Mongla"
+    },
+    "position": [
+      89.6,
+      22.48
+    ]
+  },
+  "journey": {
+    "bn": "মোংলা পর্যন্ত বাসে সময়ের হিসাব ভিন্ন ভিন্ন, ৮ ঘণ্টা পর্যন্ত ধরে রাখুন",
+    "en": "Reported bus times to Mongla vary, so allow up to 8 hours"
+  },
+  "alert": {
+    "bn": "প্রতিবছর ১ জুন থেকে ৩১ আগস্ট সুন্দরবনে পর্যটক প্রবেশ বন্ধ থাকে।",
+    "en": "The Sundarbans is closed to visitors every year from 1 June to 31 August."
+  },
+  "steps": [
+    {
+      "bn": "ঢাকার সায়েদাবাদ থেকে মোংলার বাস ধরুন। অথবা বাসে বা ট্রেনে খুলনা গিয়ে সোনাডাঙ্গা টার্মিনাল থেকে মোংলার বাস নিন।",
+      "en": "Take a bus to Mongla from Sayedabad in Dhaka. Or go to Khulna by bus or train and change at Sonadanga terminal."
+    },
+    {
+      "bn": "মোংলা ঘাট থেকে করমজলের নৌকা ভাড়া করুন। যাত্রীসংখ্যা, ফেরার সময় ও মোট ভাড়া আগে ঠিক করুন।",
+      "en": "Hire a boat to Karamjal at the Mongla ghat. Agree the number of people, return time and total price first."
+    },
+    {
+      "bn": "বন বিভাগের প্রবেশ ফি দিন। নৌকার ভাড়ায় ফি ধরা আছে কি না জেনে নিন।",
+      "en": "Pay the Forest Department entry fee. Ask whether the boat price already includes it."
+    },
+    {
+      "bn": "করমজলে কাঠের পথ ধরে হাঁটুন, কুমির ও হরিণ প্রজননকেন্দ্র দেখুন। দিনের আলো থাকতেই ফিরুন।",
+      "en": "Walk the boardwalk and see the crocodile and deer breeding centre at Karamjal. Return in daylight."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "ঢাকা–মোংলা বাস",
+        "en": "Dhaka–Mongla bus"
+      },
+      "low": 500,
+      "high": 700
+    },
+    {
+      "item": {
+        "bn": "খুলনা–মোংলা লোকাল বাস",
+        "en": "Khulna–Mongla local bus"
+      },
+      "low": 60,
+      "high": 80
+    },
+    {
+      "item": {
+        "bn": "নৌকা, করমজল (পুরো নৌকা)",
+        "en": "Boat, Karamjal (whole boat)"
+      },
+      "low": 1000,
+      "high": 2000
+    },
+    {
+      "item": {
+        "bn": "নৌকা, করমজল ও হাড়বাড়িয়া (পুরো নৌকা)",
+        "en": "Boat, Karamjal and Harbaria (whole boat)"
+      },
+      "low": 4000,
+      "high": 5000
+    },
+    {
+      "item": {
+        "bn": "করমজল প্রবেশ, বাংলাদেশি",
+        "en": "Karamjal entry, Bangladeshi"
+      },
+      "low": 40,
+      "high": 40
+    },
+    {
+      "item": {
+        "bn": "করমজল প্রবেশ, বিদেশি",
+        "en": "Karamjal entry, foreign visitor"
+      },
+      "low": 500,
+      "high": 500
+    }
+  ],
+  "tips": [
+    {
+      "bn": "দলের সঙ্গে ও নির্ধারিত পথে থাকুন। এখানে বাঘ ও কুমির আছে।",
+      "en": "Stay with your group and on the path. Tigers and crocodiles live here."
+    },
+    {
+      "bn": "খাবার পানি সঙ্গে নিন এবং সব ময়লা ফেরত আনুন।",
+      "en": "Bring drinking water, and take all your litter back with you."
+    },
+    {
+      "bn": "বনের গভীরে বা রাতে থাকতে চাইলে বন বিভাগের অনুমতি লাগে, অনুমোদিত অপারেটরের সঙ্গে যান।",
+      "en": "Longer or overnight trips need a Forest Department permit. Go with an approved operator."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TBS: Sundarbans reopens after three-month closure",
+      "url": "https://www.tbsnews.net/bangladesh/sundarbans-reopens-after-three-month-fishing-tourism-ban-1530031"
+    },
+    {
+      "title": "Prothom Alo: Sundarbans travel tips and boat costs",
+      "url": "https://en.prothomalo.com/lifestyle/travel/w98r1j51u3"
+    },
+    {
+      "title": "Greater Sundarbans: fees and permits",
+      "url": "https://greatersundarbans.org/fees-permits"
+    },
+    {
+      "title": "Go Bangladesh: Dhaka to Sundarbans 2026",
+      "url": "https://blog.gobangladesh.com.bd/2026/08/06/dhaka-to-sundarbans-the-complete-travel-guide/"
+    },
+    {
+      "title": "The Sundarban Tour: reaching the Sundarbans 2026",
+      "url": "https://thesundarbantour.com/how-to-reach-sundarbans-from-dhaka/"
+    },
+    {
+      "title": "Rome2Rio: Dhaka to Mongla",
+      "url": "https://www.rome2rio.com/s/Dhaka/Mongla-port"
+    }
+  ]
+}

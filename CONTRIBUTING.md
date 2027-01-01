@@ -44,6 +44,17 @@ one-line diff. Do not change `id` values, because other records refer to them.
    served at `/geojson/<file>`.
 5. Set `geojson_path` on the matching records, and add the source and licence to `data/README.md`.
 
+## Add or update a travel cheat-sheet
+
+1. Edit the destination's file in `data/travel`, or copy one to add a destination and list it in
+   `lib/travel.ts`. Give every text in Bangla and English, name your sources, and set `collected` to
+   the day you looked up the prices. If sources disagree, give a range.
+2. Build and start the site (`npm run build && npm start`), then run `npm run cheat-sheets` in a
+   second terminal to recreate the PDF and JPG files. It needs Playwright, see
+   `scripts/render-cheat-sheets.mjs`.
+3. Commit the files in `public/cheat-sheets` too. `npm run data:validate` fails if they are older
+   than the text. It cannot see design changes, so run step 2 after those as well.
+
 ## Translate
 
 All interface text is in `messages/bn.json` and `messages/en.json`. Both files must have the same

@@ -1,0 +1,161 @@
+{
+  "slug": "sreemangal",
+  "district_id": "BD6058",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "শ্রীমঙ্গল",
+    "en": "Sreemangal"
+  },
+  "summary": {
+    "bn": "চা-বাগান, লাউয়াছড়া বন আর সাত রঙের চায়ের শহর।",
+    "en": "Tea gardens, the Lawachara forest, and the famous seven-layer tea."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "শ্রীমঙ্গল",
+      "en": "Sreemangal"
+    },
+    "position": [
+      91.73,
+      24.31
+    ]
+  },
+  "journey": {
+    "bn": "বাসে সাধারণত ৪–৬ ঘণ্টা, যানজটে আরও বেশি",
+    "en": "Usually 4–6 hours by bus, longer in heavy traffic"
+  },
+  "steps": [
+    {
+      "bn": "ঢাকা থেকে সিলেটগামী পারাবত, জয়ন্তিকা, কালনী বা উপবন ট্রেনের শ্রীমঙ্গলের টিকিট কাটুন: eticket.railway.gov.bd। সাপ্তাহিক ছুটির দিন দেখে নিন।",
+      "en": "Book a seat to Sreemangal on a Sylhet-bound train (Parabat, Jayantika, Kalni or Upaban) at eticket.railway.gov.bd. Each has a weekly day off, so check yours."
+    },
+    {
+      "bn": "অথবা ঢাকার সায়েদাবাদ থেকে শ্রীমঙ্গল বা মৌলভীবাজারের বাস ধরুন।",
+      "en": "Or take a bus towards Sreemangal or Moulvibazar from Sayedabad in Dhaka."
+    },
+    {
+      "bn": "শহর থেকে সারা দিনের জন্য সিএনজি ভাড়া করুন। কোথায় কোথায় যাবেন, আগেই ঠিক করে নিন।",
+      "en": "Hire a CNG auto-rickshaw in town for the day, and agree the stops in advance."
+    },
+    {
+      "bn": "সকালে লাউয়াছড়া বনে যান, তখন উল্লুক দেখার সম্ভাবনা বেশি। এরপর মাধবপুর লেক ও চা-বাগান ঘুরুন।",
+      "en": "Visit Lawachara forest in the morning, the best time to spot gibbons, then Madhabpur Lake and the tea gardens."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "ট্রেন, শোভন চেয়ার",
+        "en": "Train, Shovan Chair"
+      },
+      "low": 275,
+      "high": 300
+    },
+    {
+      "item": {
+        "bn": "ট্রেন, স্নিগ্ধা (এসি চেয়ার)",
+        "en": "Train, Snigdha (AC chair)"
+      },
+      "low": 524,
+      "high": 570
+    },
+    {
+      "item": {
+        "bn": "বাস, নন-এসি",
+        "en": "Bus, non-AC"
+      },
+      "low": 500,
+      "high": 800
+    },
+    {
+      "item": {
+        "bn": "সিএনজি, সারা দিন (পুরো গাড়ি)",
+        "en": "CNG for the day (whole vehicle)"
+      },
+      "low": 1200,
+      "high": 1500
+    },
+    {
+      "item": {
+        "bn": "লাউয়াছড়া প্রবেশ, বাংলাদেশি",
+        "en": "Lawachara entry, Bangladeshi"
+      },
+      "low": 20,
+      "high": 50,
+      "note": {
+        "bn": "কোনো কোনো সূত্রে বিনামূল্যে",
+        "en": "Free according to some sources"
+      }
+    },
+    {
+      "item": {
+        "bn": "লাউয়াছড়া প্রবেশ, বিদেশি",
+        "en": "Lawachara entry, foreign visitor"
+      },
+      "low": 500,
+      "high": 500,
+      "note": {
+        "bn": "কোনো কোনো সূত্রে কম",
+        "en": "Lower according to some sources"
+      }
+    },
+    {
+      "item": {
+        "bn": "বনের গাইড (প্রতি দল)",
+        "en": "Forest guide (per group)"
+      },
+      "low": 300,
+      "high": 800,
+      "note": {
+        "bn": "১–২ ঘণ্টা; বাধ্যতামূলক কি না গেটে জেনে নিন",
+        "en": "1–2 hours; ask at the gate if one is required"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "bn": "বনে নির্ধারিত পথে হাঁটুন, শব্দ কম করুন এবং প্রাণীদের খাবার দেবেন না।",
+      "en": "Stay on the marked forest trails, keep quiet, and do not feed the animals."
+    },
+    {
+      "bn": "বর্ষায় জোঁক থাকে। লম্বা মোজা ও পানিরোধক জুতা নিন।",
+      "en": "Expect leeches in the rainy season. Bring long socks and waterproof shoes."
+    },
+    {
+      "bn": "চা-বাগানে ঢোকার আগে অনুমতি নিন।",
+      "en": "Ask permission before walking into a tea garden."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unseen Bangladesh: Dhaka–Sreemangal train and bus 2026",
+      "url": "https://unseenbangladesh.com/en/blog/dhaka-to-sreemangal-train-schedule-fare-bus"
+    },
+    {
+      "title": "Travel Mate: train fares",
+      "url": "https://www.travelmate.com.bd/dhaka-to-sreemangal-train-schedule-and-ticket-price/"
+    },
+    {
+      "title": "Evergreen Transport: bus fares and times",
+      "url": "https://evergreentransport.com.bd/blog/dhaka-to-sreemangal-bus-fares-counters-travel-time-trip-tips"
+    },
+    {
+      "title": "UNB: Lawachara travel guide",
+      "url": "https://unb.com.bd/category/lifestyle/lawachara-national-park-travel-guide-evergreen-forest-in-northeastern-bangladesh/124042"
+    },
+    {
+      "title": "Go Bangladesh: Lawachara",
+      "url": "https://blog.gobangladesh.com.bd/2026/07/22/how-to-travel-to-lawachara-national-park/"
+    }
+  ]
+}

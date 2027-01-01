@@ -79,3 +79,44 @@ export type BoundaryCollection = GeoJSON.FeatureCollection<
   GeoJSON.Polygon | GeoJSON.MultiPolygon,
   BoundaryProperties
 >;
+
+export type LocalText = Record<'bn' | 'en', string>;
+
+interface RouteStop {
+  name: LocalText;
+  /** [longitude, latitude] */
+  position: [number, number];
+}
+
+/** Price range in taka, as reported by the listed sources. */
+export interface Fare {
+  item: LocalText;
+  low: number;
+  high: number;
+  note?: LocalText;
+}
+
+/** A one-page travel guide; see data/travel. */
+export interface CheatSheet {
+  slug: string;
+  district_id: string;
+  /** Date the prices were last collected from the sources, as YYYY-MM-DD. */
+  collected: string;
+  name: LocalText;
+  summary: LocalText;
+  start: RouteStop;
+  end: RouteStop;
+  journey: LocalText;
+  /** Something every visitor must know first, such as a closed season. */
+  alert?: LocalText;
+  steps: LocalText[];
+  fares: Fare[];
+  tips: LocalText[];
+  sources: { title: string; url: string }[];
+}
+
+export interface EmergencyNumber {
+  number: string;
+  label: LocalText;
+  source: string;
+}

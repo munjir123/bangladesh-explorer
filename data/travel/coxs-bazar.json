@@ -1,0 +1,169 @@
+{
+  "slug": "coxs-bazar",
+  "district_id": "BD2022",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "কক্সবাজার",
+    "en": "Cox’s Bazar"
+  },
+  "summary": {
+    "bn": "দীর্ঘ বালুকাময় সমুদ্রসৈকত, সঙ্গে পাহাড়ঘেঁষা মেরিন ড্রাইভ।",
+    "en": "A very long sandy beach, with the hill-lined Marine Drive beside it."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "কক্সবাজার",
+      "en": "Cox’s Bazar"
+    },
+    "position": [
+      91.98,
+      21.44
+    ]
+  },
+  "journey": {
+    "bn": "ট্রেনে প্রায় সাড়ে ৮ ঘণ্টা, বাসে ১০–১২ ঘণ্টা",
+    "en": "About 8½ hours by train, 10–12 hours by bus"
+  },
+  "steps": [
+    {
+      "bn": "বাংলাদেশ রেলওয়ের ওয়েবসাইট eticket.railway.gov.bd থেকে কক্সবাজারের ট্রেনের টিকিট কাটুন। ছুটির সময় আগেভাগে কাটুন।",
+      "en": "Book a train to Cox’s Bazar on the Bangladesh Railway site, eticket.railway.gov.bd. Book early for holidays."
+    },
+    {
+      "bn": "রাতের ট্রেনে উঠলে সকালে পৌঁছাবেন। ট্রেন না পেলে ঢাকা থেকে সরাসরি বাস আছে।",
+      "en": "A night train arrives in the morning. If trains are full, direct buses run from Dhaka."
+    },
+    {
+      "bn": "স্টেশন বা বাস টার্মিনাল থেকে অটোরিকশা বা ইজিবাইকে কলাতলী, সুগন্ধা বা লাবণী সৈকতে যান। ওঠার আগে ভাড়া ঠিক করে নিন।",
+      "en": "Take an auto-rickshaw or easy bike to Kolatoli, Sugandha or Laboni beach. Agree the fare before you get in."
+    },
+    {
+      "bn": "আধা দিন হাতে রেখে মেরিন ড্রাইভ ধরে হিমছড়ি ও ইনানী সৈকত ঘুরে আসুন।",
+      "en": "Set aside half a day for Himchari and Inani beach along Marine Drive."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "ট্রেন, শোভন চেয়ার",
+        "en": "Train, Shovan Chair"
+      },
+      "low": 685,
+      "high": 754
+    },
+    {
+      "item": {
+        "bn": "ট্রেন, স্নিগ্ধা (এসি চেয়ার)",
+        "en": "Train, Snigdha (AC chair)"
+      },
+      "low": 1311,
+      "high": 1449
+    },
+    {
+      "item": {
+        "bn": "বাস, নন-এসি",
+        "en": "Bus, non-AC"
+      },
+      "low": 980,
+      "high": 1200
+    },
+    {
+      "item": {
+        "bn": "বাস, এসি",
+        "en": "Bus, AC"
+      },
+      "low": 1200,
+      "high": 2500
+    },
+    {
+      "item": {
+        "bn": "বিমান",
+        "en": "Flight"
+      },
+      "low": 6500,
+      "high": 8000,
+      "note": {
+        "bn": "তারিখ ও এয়ারলাইনভেদে বদলায়",
+        "en": "Varies by date and airline"
+      }
+    },
+    {
+      "item": {
+        "bn": "হিমছড়ি, শেয়ারের জিপ",
+        "en": "Himchari by shared jeep"
+      },
+      "low": 70,
+      "high": 100
+    },
+    {
+      "item": {
+        "bn": "হিমছড়ি, সিএনজি (পুরো গাড়ি)",
+        "en": "Himchari by CNG (whole vehicle)"
+      },
+      "low": 300,
+      "high": 600,
+      "note": {
+        "bn": "একমুখী",
+        "en": "One way"
+      }
+    },
+    {
+      "item": {
+        "bn": "হিমছড়ি প্রবেশ ফি",
+        "en": "Himchari entry"
+      },
+      "low": 20,
+      "high": 100,
+      "note": {
+        "bn": "বিদেশিদের জন্য বেশি",
+        "en": "Higher for foreign visitors"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "bn": "সৈকতে লাল পতাকা থাকলে পানিতে নামবেন না। লাইফগার্ড আছে এমন জায়গায় গোসল করুন।",
+      "en": "Do not enter the sea where red flags are flying. Swim only near lifeguards."
+    },
+    {
+      "bn": "বর্ষায় ও ঘূর্ণিঝড়ের মৌসুমে রওনা হওয়ার আগে ১০৯০ নম্বরে আবহাওয়ার খবর নিন।",
+      "en": "In the monsoon and cyclone seasons, check the weather on 1090 before you leave."
+    }
+  ],
+  "sources": [
+    {
+      "title": "BSS: Dhaka–Cox’s Bazar train fare (Oct 2026)",
+      "url": "https://www.bssnews.net/news/438745"
+    },
+    {
+      "title": "Prothom Alo: revised train fares",
+      "url": "https://en.prothomalo.com/bangladesh/5nmvkt098y"
+    },
+    {
+      "title": "Unseen Bangladesh: bus, train and flight fares 2026",
+      "url": "https://unseenbangladesh.com/en/blog/dhaka-to-coxs-bazar-bus-train-flight"
+    },
+    {
+      "title": "ShipTickets: bus fares 2026",
+      "url": "https://www.shiptickets.bd/dhaka-to-coxs-bazar-bus-ticket-price"
+    },
+    {
+      "title": "Go Bangladesh: Himchari",
+      "url": "https://blog.gobangladesh.com.bd/2026/08/10/how-to-travel-to-himchari-national-park-in-himchari/"
+    },
+    {
+      "title": "The Traveler BD: trip cost, flights and Himchari",
+      "url": "https://thetravelerbd.com/coxs-bazar-trip-cost-from-dhaka/"
+    }
+  ]
+}

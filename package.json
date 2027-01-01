@@ -16,7 +16,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "data:import": "node scripts/import-admin-data.mjs",
-    "data:validate": "node scripts/validate-data.mjs"
+    "data:validate": "node scripts/validate-data.mjs",
+    "cheat-sheets": "node scripts/render-cheat-sheets.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

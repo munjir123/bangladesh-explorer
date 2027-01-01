@@ -1,0 +1,50 @@
+[
+  {
+    "number": "999",
+    "label": {
+      "bn": "জরুরি সেবা: পুলিশ, ফায়ার, অ্যাম্বুলেন্স",
+      "en": "Emergency: police, fire, ambulance"
+    },
+    "source": "https://github.com/nafiz-xd/emergency-numbers-bd"
+  },
+  {
+    "number": "01320222222",
+    "label": {
+      "bn": "ট্যুরিস্ট পুলিশ",
+      "en": "Tourist Police"
+    },
+    "source": "https://touristpolice.gov.bd/pages/static-pages/6922dc13933eb65569e0e4c1"
+  },
+  {
+    "number": "102",
+    "label": {
+      "bn": "ফায়ার সার্ভিস",
+      "en": "Fire service"
+    },
+    "source": "https://www.tbsnews.net/bangladesh/fire-service-launches-3-digit-hotline-number-102-870521"
+  },
+  {
+    "number": "16263",
+    "label": {
+      "bn": "স্বাস্থ্য বাতায়ন (ডাক্তারের পরামর্শ)",
+      "en": "Shasthyo Batayon (medical advice)"
+    },
+    "source": "https://github.com/nafiz-xd/emergency-numbers-bd"
+  },
+  {
+    "number": "109",
+    "label": {
+      "bn": "নারী ও শিশু নির্যাতন প্রতিরোধ",
+      "en": "Violence against women and children"
+    },
+    "source": "https://github.com/nafiz-xd/emergency-numbers-bd"
+  },
+  {
+    "number": "1090",
+    "label": {
+      "bn": "আবহাওয়া ও দুর্যোগের আগাম বার্তা",
+      "en": "Weather and disaster warnings"
+    },
+    "source": "https://github.com/nafiz-xd/emergency-numbers-bd"
+  }
+]

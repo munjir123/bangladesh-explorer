@@ -34,6 +34,12 @@ except for 2 upazilas and 151 unions in the source that have no code yet; theirs
 The outlines are for learning and general reference. They are not survey-grade and do not express a
 position on any boundary.
 
+## Travel cheat-sheets
+
+`travel/*.json` holds the routes, fares and tips, and `travel/emergency.json` the phone numbers.
+Each file lists its sources. Prices were collected from search results of news and travel sites, not
+from operators or an official fare table, so treat them as estimates. Corrections are very welcome.
+
 ## Updating
 
 `npm run data:import` rebuilds the unit tables and outlines from a pinned upstream version, and
