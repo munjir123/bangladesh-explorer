@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { RouteMap } from '@/components/travel/RouteMap';
+import { CountryOutline, RouteMap } from '@/components/travel/RouteMap';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { pageMetadata } from '@/lib/site';
@@ -21,6 +21,7 @@ export default async function TravelPage({ params: { locale } }: Props) {
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <h1 className="font-display text-4xl leading-snug">{t('title')}</h1>
       <p className="mt-2 max-w-prose text-lg text-muted">{t('description')}</p>
+      <CountryOutline />
       <ul className="mt-8 grid gap-x-10 gap-y-8 md:grid-cols-3">
         {CHEAT_SHEETS.map((sheet) => (
           <li key={sheet.slug} className="stitch flex flex-col border-t-2 pt-6">

@@ -1,0 +1,137 @@
+{
+  "slug": "kuakata",
+  "district_id": "BD1078",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "কুয়াকাটা",
+    "en": "Kuakata"
+  },
+  "summary": {
+    "bn": "একই সৈকত থেকে সূর্যোদয় ও সূর্যাস্ত দেখার জায়গা।",
+    "en": "A beach where you can watch both sunrise and sunset over the sea."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "কুয়াকাটা",
+      "en": "Kuakata"
+    },
+    "position": [
+      90.12,
+      21.82
+    ]
+  },
+  "journey": {
+    "bn": "পদ্মা সেতু হয়ে বাসে ৬–১০ ঘণ্টা",
+    "en": "6–10 hours by bus over the Padma Bridge"
+  },
+  "steps": [
+    {
+      "bn": "ঢাকার সায়েদাবাদ বা গাবতলী থেকে কুয়াকাটার সরাসরি বাস ধরুন। রাতের বাসে সকালে পৌঁছাবেন।",
+      "en": "Take a direct bus to Kuakata from Sayedabad or Gabtoli in Dhaka. A night bus arrives in the morning."
+    },
+    {
+      "bn": "অথবা সদরঘাট থেকে রাতের লঞ্চে পটুয়াখালী, তারপর প্রায় ২ ঘণ্টা বাসে।",
+      "en": "Or take the overnight launch from Sadarghat to Patuakhali, then a bus for about 2 hours."
+    },
+    {
+      "bn": "মোটরসাইকেল ভাড়া করে গঙ্গামতি ও লাল কাঁকড়ার চর ঘুরুন। সূর্যোদয় দেখতে ভোরের আগে রওনা দিন।",
+      "en": "Hire a motorbike with a driver to Gangamati and the red crab beach. Leave before dawn for sunrise."
+    },
+    {
+      "bn": "ফাতরার চরে যেতে ঘাট থেকে ট্রলার নিন। ফেরার সময় জেনে রাখুন।",
+      "en": "For Fatrar Char, take a trawler from the ghat and ask when it returns."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "বাস, নন-এসি",
+        "en": "Bus, non-AC"
+      },
+      "low": 700,
+      "high": 900
+    },
+    {
+      "item": {
+        "bn": "বাস, এসি",
+        "en": "Bus, AC"
+      },
+      "low": 1100,
+      "high": 1800
+    },
+    {
+      "item": {
+        "bn": "লঞ্চের ডেক, ঢাকা–পটুয়াখালী",
+        "en": "Launch deck, Dhaka–Patuakhali"
+      },
+      "low": 300,
+      "high": 500
+    },
+    {
+      "item": {
+        "bn": "মোটরসাইকেল ভ্রমণ (দুজন)",
+        "en": "Motorbike tour (two people)"
+      },
+      "low": 500,
+      "high": 800
+    },
+    {
+      "item": {
+        "bn": "ফাতরার চর, শেয়ারের ট্রলার",
+        "en": "Fatrar Char, shared trawler"
+      },
+      "low": 200,
+      "high": 400
+    },
+    {
+      "item": {
+        "bn": "ফাতরার চর, পুরো ট্রলার",
+        "en": "Fatrar Char, whole trawler"
+      },
+      "low": 2000,
+      "high": 3000
+    }
+  ],
+  "tips": [
+    {
+      "bn": "ঘূর্ণিঝড়ের মৌসুমে রওনা হওয়ার আগে ১০৯০ নম্বরে খবর নিন। সংকেত থাকলে ট্রলারে উঠবেন না।",
+      "en": "In cyclone season, call 1090 before you leave. Do not board a trawler while a warning signal is up."
+    },
+    {
+      "bn": "মোটরসাইকেলে হেলমেট চান, ট্রলারে লাইফ জ্যাকেট।",
+      "en": "Ask for a helmet on the motorbike and a life jacket on the trawler."
+    },
+    {
+      "bn": "লাল কাঁকড়ার পেছনে ছুটবেন না, দূর থেকে দেখুন।",
+      "en": "Watch the red crabs from a distance and do not chase them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Travel Helper BD: Dhaka–Kuakata bus 2026",
+      "url": "https://www.travelhelperbd.com/en/bus/dhaka-to-kuakata"
+    },
+    {
+      "title": "Unseen Bangladesh: Kuakata",
+      "url": "https://unseenbangladesh.com/en/blog/kuakata-travel-guide"
+    },
+    {
+      "title": "Vromon Guide: Kuakata",
+      "url": "https://vromonguide.com/place/kuakata"
+    },
+    {
+      "title": "Ghorafera: Fatrar Char and Gangamati",
+      "url": "https://ghorafera.com/fatrar-char-travel-guide"
+    }
+  ]
+}

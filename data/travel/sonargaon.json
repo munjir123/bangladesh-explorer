@@ -1,0 +1,145 @@
+{
+  "slug": "sonargaon",
+  "district_id": "BD3067",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "সোনারগাঁও",
+    "en": "Sonargaon"
+  },
+  "summary": {
+    "bn": "বাংলার পুরোনো রাজধানী ও পানাম নগর, ঢাকা থেকে এক দিনের ভ্রমণ।",
+    "en": "The old capital of Bengal and Panam City, as a day trip from Dhaka."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "সোনারগাঁও",
+      "en": "Sonargaon"
+    },
+    "position": [
+      90.6,
+      23.65
+    ]
+  },
+  "journey": {
+    "bn": "বাসে ১–২ ঘণ্টা ধরে রাখুন, যানজটে আরও বেশি",
+    "en": "Allow 1–2 hours by bus, more in heavy traffic"
+  },
+  "alert": {
+    "bn": "জাদুঘর বৃহস্পতিবার বন্ধ, কোনো কোনো সূত্রে বুধবারও।",
+    "en": "The museum is closed on Thursdays, and on Wednesdays too according to some sources."
+  },
+  "steps": [
+    {
+      "bn": "ঢাকার গুলিস্তান থেকে স্বদেশ, বোরাক বা দোয়েল বাসে মোগরাপাড়া চৌরাস্তায় নামুন।",
+      "en": "From Gulistan in Dhaka, take a Swadesh, Borak or Doyel bus to Mograpara crossroads."
+    },
+    {
+      "bn": "সেখান থেকে অটোরিকশায় লোক ও কারুশিল্প জাদুঘরে যান, দূরত্ব প্রায় ২ কিমি।",
+      "en": "Take an auto-rickshaw to the Folk Art and Crafts Museum, about 2 km away."
+    },
+    {
+      "bn": "জাদুঘর দেখে পানাম নগরে যান, পুরোনো বণিকদের বাড়ির সারি দেখুন।",
+      "en": "After the museum, go on to Panam City and its street of old merchants’ houses."
+    },
+    {
+      "bn": "সন্ধ্যার যানজট এড়াতে বিকেলেই ফিরুন।",
+      "en": "Head back in the afternoon to avoid the evening traffic."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "গুলিস্তান–মোগরাপাড়া বাস",
+        "en": "Gulistan–Mograpara bus"
+      },
+      "low": 40,
+      "high": 45,
+      "note": {
+        "bn": "পুরোনো তথ্য, এখন বেশি হতে পারে",
+        "en": "Older figure, may be higher now"
+      }
+    },
+    {
+      "item": {
+        "bn": "অটোরিকশা, মোগরাপাড়া থেকে",
+        "en": "Auto-rickshaw from Mograpara"
+      },
+      "low": 10,
+      "high": 30
+    },
+    {
+      "item": {
+        "bn": "জাদুঘর প্রবেশ, বাংলাদেশি",
+        "en": "Museum entry, Bangladeshi"
+      },
+      "low": 30,
+      "high": 50
+    },
+    {
+      "item": {
+        "bn": "জাদুঘর প্রবেশ, বিদেশি",
+        "en": "Museum entry, foreign visitor"
+      },
+      "low": 100,
+      "high": 100
+    },
+    {
+      "item": {
+        "bn": "পানাম নগর প্রবেশ, বাংলাদেশি",
+        "en": "Panam City entry, Bangladeshi"
+      },
+      "low": 15,
+      "high": 20
+    },
+    {
+      "item": {
+        "bn": "পানাম নগর প্রবেশ, বিদেশি",
+        "en": "Panam City entry, foreign visitor"
+      },
+      "low": 100,
+      "high": 200
+    }
+  ],
+  "tips": [
+    {
+      "bn": "পানাম নগরের ভবনগুলো জরাজীর্ণ। ভেতরে ঢুকবেন না, ছাদে উঠবেন না।",
+      "en": "The buildings of Panam City are fragile. Do not go inside or climb on the roofs."
+    },
+    {
+      "bn": "ছুটির দিনে ভিড় বেশি, সকালে যান।",
+      "en": "It gets crowded on holidays, so go in the morning."
+    },
+    {
+      "bn": "জামদানি কিনলে হাতে বোনা কি না জিজ্ঞেস করুন।",
+      "en": "If you buy a jamdani sari, ask whether it is handwoven."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nijhoom: Sonargaon and Panam Nagar",
+      "url": "https://nijhoom.com/sonargaon-panam-nagar-travel-guide/"
+    },
+    {
+      "title": "Kuhudak: Sonargaon museum",
+      "url": "https://kuhudak.com/place/bangladesh-folk-art-and-craft-foundation-narayanganj/"
+    },
+    {
+      "title": "Vromon Guide: Panam City",
+      "url": "https://vromonguide.com/place/panam-city"
+    },
+    {
+      "title": "Tourfo: Panam Nagar",
+      "url": "https://tourfo.com/bn/tourist-places/panam-nagar"
+    }
+  ]
+}

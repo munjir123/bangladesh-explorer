@@ -49,6 +49,8 @@ one-line diff. Do not change `id` values, because other records refer to them.
 1. Edit the destination's file in `data/travel`, or copy one to add a destination and list it in
    `lib/travel.ts`. Give every text in Bangla and English, name your sources, and set `collected` to
    the day you looked up the prices. If sources disagree, give a range.
+   Do not add places that the authorities have closed or restricted: people share the downloads, and
+   a saved file cannot warn them when the situation changes.
 2. Build and start the site (`npm run build && npm start`), then run `npm run cheat-sheets` in a
    second terminal to recreate the PDF and JPG files. It needs Playwright, see
    `scripts/render-cheat-sheets.mjs`.

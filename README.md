@@ -21,8 +21,8 @@ An open-source, bilingual (Bangla and English) interactive map and geography pla
 - Bangla by default, with an English switch, Bangla numerals and dark mode
 - Open data: names and codes for divisions, districts, upazilas and unions, plus GeoJSON
   outlines of divisions and districts
-- **Travel cheat-sheets** for Cox's Bazar, Sreemangal and the Sundarbans: route, steps, typical
-  fares and emergency numbers on one page, free as PDF and JPG in both languages.
+- **Travel cheat-sheets** for nine destinations, from Cox's Bazar to Paharpur: route, steps,
+  typical fares and emergency numbers on one page, free as PDF and JPG in both languages.
 
 This is version 1, a foundation. See the [roadmap](#roadmap) for what is planned.
 
@@ -113,7 +113,7 @@ Unticked items are not built yet. Contributions are welcome.
 
 **Travel and community**
 
-- [x] Downloadable travel cheat-sheets (three destinations so far)
+- [x] Downloadable travel cheat-sheets (nine destinations so far)
 - [ ] Downloadable 3D Atlas e-book
 - [ ] Offline support (PWA)
 - [ ] Hidden gems, community photos and custom map skins, with moderation

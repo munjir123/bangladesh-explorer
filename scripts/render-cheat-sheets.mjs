@@ -25,33 +25,30 @@ const [WIDTH, HEIGHT, MARGIN] = [794, 1123, 38];
 
 mkdirSync(outDir, { recursive: true });
 const browser = await chromium.launch();
+async function render(slug, locale) {
+  const page = await browser.newPage({
+    viewport: { width: WIDTH, height: HEIGHT },
+    deviceScaleFactor: 2,
+  });
+  const response = await page.goto(`${baseUrl}/${locale}/travel/${slug}`);
+  if (!response?.ok()) throw new Error(`${locale}/${slug}: HTTP ${response?.status()}`);
+  await page.emulateMedia({ media: 'print' });
+  await page.evaluate(() => document.fonts.ready);
+
+  const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true });
+  const pages = pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length;
+  if (pages !== 1) throw new Error(`${locale}/${slug}: needs ${pages} pages, must fit on one`);
+
+  await page.addStyleTag({ content: `body { padding: ${MARGIN}px; }` });
+  await page.screenshot({ path: `${outDir}${slug}-${locale}.jpg`, type: 'jpeg', quality: 85 });
+  writeFileSync(`${outDir}${slug}-${locale}.pdf`, pdf);
+  await page.close();
+}
+
 try {
-  const jobs = CHEAT_SHEETS.flatMap((slug) => LOCALES.map((locale) => ({ slug, locale })));
-  await Promise.all(
-    jobs.map(async ({ slug, locale }) => {
-      const page = await browser.newPage({
-        viewport: { width: WIDTH, height: HEIGHT },
-        deviceScaleFactor: 2,
-      });
-      const response = await page.goto(`${baseUrl}/${locale}/travel/${slug}`);
-      if (!response?.ok()) throw new Error(`${locale}/${slug}: HTTP ${response?.status()}`);
-      await page.emulateMedia({ media: 'print' });
-      await page.evaluate(() => document.fonts.ready);
-
-      const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true });
-      const pages = pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length;
-      if (pages !== 1) throw new Error(`${locale}/${slug}: needs ${pages} pages, must fit on one`);
-
-      await page.addStyleTag({ content: `body { padding: ${MARGIN}px; }` });
-      await page.screenshot({
-        path: `${outDir}${slug}-${locale}.jpg`,
-        type: 'jpeg',
-        quality: 85,
-      });
-      writeFileSync(`${outDir}${slug}-${locale}.pdf`, pdf);
-      await page.close();
-    }),
-  );
+  for (const slug of CHEAT_SHEETS) {
+    await Promise.all(LOCALES.map((locale) => render(slug, locale)));
+  }
 } finally {
   await browser.close();
 }

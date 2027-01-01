@@ -1,0 +1,137 @@
+{
+  "slug": "paharpur",
+  "district_id": "BD5064",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "পাহাড়পুর",
+    "en": "Paharpur"
+  },
+  "summary": {
+    "bn": "সোমপুর মহাবিহার: অষ্টম শতকের বৌদ্ধ বিহার, ইউনেস্কো বিশ্ব ঐতিহ্য।",
+    "en": "Somapura Mahavihara, an 8th-century Buddhist monastery and UNESCO World Heritage Site."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "পাহাড়পুর",
+      "en": "Paharpur"
+    },
+    "position": [
+      88.977,
+      25.031
+    ]
+  },
+  "journey": {
+    "bn": "জয়পুরহাট পর্যন্ত ট্রেনে প্রায় ৬½ ঘণ্টা, তারপর ১৩ কিমি",
+    "en": "About 6½ hours by train to Joypurhat, then 13 km"
+  },
+  "alert": {
+    "bn": "সাপ্তাহিক বন্ধের দিন নিয়ে সূত্রে মতভেদ আছে (রবি বা সোমবার)। যাওয়ার আগে জেনে নিন।",
+    "en": "Sources disagree on the weekly closing day (Sunday or Monday). Confirm it before you go."
+  },
+  "steps": [
+    {
+      "bn": "ঢাকা থেকে জয়পুরহাটের ট্রেনের টিকিট কাটুন: eticket.railway.gov.bd। একতা, দ্রুতযান, নীলসাগর ও পঞ্চগড় এক্সপ্রেস এই পথে চলে।",
+      "en": "Book a train from Dhaka to Joypurhat: eticket.railway.gov.bd. The Ekota, Drutojan, Nilsagar and Panchagarh Express run on this line."
+    },
+    {
+      "bn": "জয়পুরহাট স্টেশন থেকে অটোরিকশায় পাহাড়পুর যান। অপেক্ষাসহ আসা-যাওয়ার ভাড়া ঠিক করুন।",
+      "en": "From Joypurhat station, take an auto-rickshaw to Paharpur. Agree a return price that includes waiting."
+    },
+    {
+      "bn": "অথবা নওগাঁর বালুডাঙ্গা টার্মিনাল থেকে সরাসরি বাস ধরুন।",
+      "en": "Or take a direct bus from Baludanga terminal in Naogaon."
+    },
+    {
+      "bn": "মূল মন্দির, ভিক্ষুদের কক্ষ ও জাদুঘর দেখুন। হাতে অন্তত ২ ঘণ্টা রাখুন।",
+      "en": "See the central temple, the monks’ cells and the museum. Allow at least 2 hours."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "ট্রেন, শোভন চেয়ার",
+        "en": "Train, Shovan Chair"
+      },
+      "low": 405,
+      "high": 510
+    },
+    {
+      "item": {
+        "bn": "ট্রেন, স্নিগ্ধা (এসি চেয়ার)",
+        "en": "Train, Snigdha (AC chair)"
+      },
+      "low": 777,
+      "high": 978
+    },
+    {
+      "item": {
+        "bn": "নওগাঁ–পাহাড়পুর বাস",
+        "en": "Naogaon–Paharpur bus"
+      },
+      "low": 40,
+      "high": 50
+    },
+    {
+      "item": {
+        "bn": "প্রবেশ, বাংলাদেশি",
+        "en": "Entry, Bangladeshi"
+      },
+      "low": 20,
+      "high": 30
+    },
+    {
+      "item": {
+        "bn": "প্রবেশ, বিদেশি",
+        "en": "Entry, foreign visitor"
+      },
+      "low": 200,
+      "high": 200
+    }
+  ],
+  "tips": [
+    {
+      "bn": "প্রাচীন দেয়ালে উঠবেন না এবং ইট বা পোড়ামাটির ফলক ছোঁবেন না।",
+      "en": "Do not climb the ancient walls or touch the bricks and terracotta plaques."
+    },
+    {
+      "bn": "ছায়া কম। পানি ও ছাতা সঙ্গে নিন।",
+      "en": "There is little shade. Bring water and an umbrella."
+    },
+    {
+      "bn": "ফেরার ট্রেনের টিকিট আগেই কেটে রাখুন।",
+      "en": "Book your return train in advance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Train Times BD: Dhaka–Joypurhat 2026",
+      "url": "https://traintimesbd.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9F%E0%A7%81-%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B9%E0%A6%BE%E0%A6%9F/"
+    },
+    {
+      "title": "Bangladesh Railway timetable: Joypurhat–Dhaka",
+      "url": "https://bangladesh-railway.org/train-schedule/joypurhat/dhaka/"
+    },
+    {
+      "title": "Travel and Explore BD: Somapura Mahavihara",
+      "url": "https://www.travelandexplorebd.com/post/somapura-mahavihara-travel-guide"
+    },
+    {
+      "title": "Adar Bepari: Paharpur guide and tickets",
+      "url": "https://adarbepari.com/paharpur-buddhist-vihara-naogaon"
+    },
+    {
+      "title": "Kuhudak: Paharpur",
+      "url": "https://kuhudak.com/place/paharpur-buddhist-bihar/"
+    }
+  ]
+}

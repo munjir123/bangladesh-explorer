@@ -1,0 +1,133 @@
+{
+  "slug": "saint-martins",
+  "district_id": "BD2022",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "সেন্ট মার্টিন",
+    "en": "Saint Martin’s Island"
+  },
+  "summary": {
+    "bn": "প্রবাল, নারকেল গাছ আর নীল পানির দ্বীপ, যেতে হয় কক্সবাজার থেকে জাহাজে।",
+    "en": "An island of coral, coconut palms and blue water, reached by ship from Cox’s Bazar."
+  },
+  "start": {
+    "name": {
+      "bn": "কক্সবাজার",
+      "en": "Cox’s Bazar"
+    },
+    "position": [
+      91.98,
+      21.44
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "সেন্ট মার্টিন",
+      "en": "Saint Martin’s"
+    },
+    "position": [
+      92.32,
+      20.62
+    ]
+  },
+  "journey": {
+    "bn": "কক্সবাজার থেকে জাহাজে ৫–৭ ঘণ্টা",
+    "en": "5–7 hours by ship from Cox’s Bazar"
+  },
+  "alert": {
+    "bn": "২০২৬–২৭ মৌসুমে দ্বীপ খোলা ১ নভেম্বর থেকে ১৫ মার্চ। কিউআর কোডসহ ট্রাভেল পাস ছাড়া যাওয়া যাবে না।",
+    "en": "In the 2026–27 season the island is open from 1 November to 15 March. You cannot travel without a travel pass with a QR code."
+  },
+  "steps": [
+    {
+      "bn": "আগে কক্সবাজার যান। ঢাকা থেকে যাওয়ার উপায় আলাদা চিটশিটে আছে।",
+      "en": "Get to Cox’s Bazar first. A separate cheat-sheet covers the trip from Dhaka."
+    },
+    {
+      "bn": "অনুমোদিত জাহাজের টিকিট আগেভাগে কিনুন। টিকিটে কিউআর কোডসহ ট্রাভেল পাস আছে কি না দেখে নিন।",
+      "en": "Buy a ticket for an approved ship early. Check that it carries the travel pass with a QR code."
+    },
+    {
+      "bn": "নুনিয়ারছড়া ঘাট থেকে জাহাজে উঠুন। জোয়ার অনুযায়ী ছাড়ার সময় বদলায়, আগের দিন জেনে নিন।",
+      "en": "Board at the Nuniarchhara jetty. Sailing times change with the tide, so confirm yours the day before."
+    },
+    {
+      "bn": "জাতীয় পরিচয়পত্র, জন্মনিবন্ধন বা পাসপোর্টের মূল কপি সঙ্গে রাখুন।",
+      "en": "Carry your original national ID, birth certificate or passport."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "জাহাজ, আসন (আসা-যাওয়া)",
+        "en": "Ship, seat (return)"
+      },
+      "low": 4200,
+      "high": 4200
+    },
+    {
+      "item": {
+        "bn": "জাহাজ, আসন",
+        "en": "Ship, seat"
+      },
+      "low": 2200,
+      "high": 2500
+    },
+    {
+      "item": {
+        "bn": "জাহাজ, দাঁড়িয়ে",
+        "en": "Ship, standing"
+      },
+      "low": 1200,
+      "high": 1200,
+      "note": {
+        "bn": "সীমিত, আসন নেই",
+        "en": "Limited, no seat"
+      }
+    },
+    {
+      "item": {
+        "bn": "পরিবেশ ফি",
+        "en": "Environment fee"
+      },
+      "low": 100,
+      "high": 100,
+      "note": {
+        "bn": "টিকিটের দামে ধরা আছে কি না জেনে নিন",
+        "en": "Ask if the ticket includes it"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "bn": "দৈনিক পর্যটকসংখ্যা সীমিত, তাই টিকিট নিশ্চিত না করে হোটেল বুক করবেন না।",
+      "en": "Daily visitor numbers are limited, so do not book a hotel before you have a ticket."
+    },
+    {
+      "bn": "রাতে সৈকতে আলো জ্বালানো, জোরে গান ও বারবিকিউ নিষিদ্ধ।",
+      "en": "Lights on the beach at night, loud music and barbecues are banned."
+    },
+    {
+      "bn": "প্রবাল, শামুক বা কাছিম ধরবেন না। প্লাস্টিক ফেরত আনুন।",
+      "en": "Leave coral, shells and turtles alone, and take your plastic back with you."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Daily Star: Saint Martin’s rules 2026–27",
+      "url": "https://www.thedailystar.net/life-living/travel/news/saint-martins-travel-guide-tickets-hotels-travel-rules-4357701"
+    },
+    {
+      "title": "Dhaka Tribune: season dates and daily limit",
+      "url": "https://www.dhakatribune.com/bangladesh/nation/423309/saint-martin%E2%80%99s-tourist-travel-postponed-beyond"
+    },
+    {
+      "title": "Elmarena: ship tickets 2026–27",
+      "url": "https://elmarena.com/en/blog/saint-martin-ship-tickets/"
+    },
+    {
+      "title": "ShipTickets: Saint Martin ship fares",
+      "url": "https://www.shiptickets.bd/"
+    }
+  ]
+}

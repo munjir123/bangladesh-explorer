@@ -1,0 +1,129 @@
+{
+  "slug": "sixty-dome-mosque",
+  "district_id": "BD4001",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "ষাট গম্বুজ মসজিদ",
+    "en": "Sixty Dome Mosque"
+  },
+  "summary": {
+    "bn": "পনেরো শতকের মসজিদ-নগরী বাগেরহাট, ইউনেস্কো বিশ্ব ঐতিহ্য।",
+    "en": "The great mosque of 15th-century Bagerhat, a UNESCO World Heritage Site."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "বাগেরহাট",
+      "en": "Bagerhat"
+    },
+    "position": [
+      89.74,
+      22.67
+    ]
+  },
+  "journey": {
+    "bn": "গাড়িতে প্রায় ৫ ঘণ্টা, বাসে আরও বেশি ধরে রাখুন",
+    "en": "About 5 hours by car, allow longer by bus"
+  },
+  "alert": {
+    "bn": "খোলা থাকার সময় ও সাপ্তাহিক বন্ধ নিয়ে সূত্রে মতভেদ আছে। যাওয়ার আগে জেনে নিন।",
+    "en": "Sources disagree on opening hours and the weekly closing day. Confirm before you go."
+  },
+  "steps": [
+    {
+      "bn": "ঢাকা থেকে বাগেরহাটের সরাসরি বাস ধরুন। কোন কাউন্টার থেকে ছাড়বে, টিকিট কাটার সময় জেনে নিন।",
+      "en": "Take a direct bus from Dhaka to Bagerhat. Ask which counter it leaves from when you book."
+    },
+    {
+      "bn": "অথবা খুলনা হয়ে যান, সেখান থেকে বাগেরহাটের লোকাল বাস নিন।",
+      "en": "Or travel through Khulna and take a local bus to Bagerhat."
+    },
+    {
+      "bn": "ষাট গম্বুজ মসজিদ ও পাশের জাদুঘর দেখুন।",
+      "en": "Visit the Sixty Dome Mosque and the museum beside it."
+    },
+    {
+      "bn": "প্রায় ২ কিমি দূরে খান জাহান আলীর মাজারে যান। ইজিবাইক নিলে ভাড়া আগে ঠিক করুন।",
+      "en": "Go on to the shrine of Khan Jahan Ali, about 2 km away. Agree the fare first if you take an easy bike."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "বাস, নন-এসি",
+        "en": "Bus, non-AC"
+      },
+      "low": 400,
+      "high": 800
+    },
+    {
+      "item": {
+        "bn": "ইজিবাইক, সারা দিন (পুরো গাড়ি)",
+        "en": "Easy bike for the day (whole vehicle)"
+      },
+      "low": 600,
+      "high": 1000
+    },
+    {
+      "item": {
+        "bn": "প্রবেশ, বাংলাদেশি",
+        "en": "Entry, Bangladeshi"
+      },
+      "low": 20,
+      "high": 50
+    },
+    {
+      "item": {
+        "bn": "প্রবেশ, বিদেশি",
+        "en": "Entry, foreign visitor"
+      },
+      "low": 200,
+      "high": 500,
+      "note": {
+        "bn": "সার্কভুক্ত দেশের জন্য কম হতে পারে",
+        "en": "May be lower for South Asian visitors"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "bn": "এটি চালু মসজিদ। শালীন পোশাক পরুন, জুতা খুলুন, নামাজের সময় ভেতরে ঘুরবেন না।",
+      "en": "This is a working mosque. Dress modestly, take off your shoes, and do not sightsee during prayers."
+    },
+    {
+      "bn": "মাজারের দিঘিতে কুমির থাকতে পারে, পানির কাছে যাবেন না।",
+      "en": "There may be crocodiles in the pond at the shrine, so keep away from the water."
+    },
+    {
+      "bn": "মোংলা একই জেলায়, তাই সুন্দরবনের করমজলের সঙ্গে মিলিয়ে যেতে পারেন।",
+      "en": "Mongla is in the same district, so you can combine this with Karamjal in the Sundarbans."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vromon Guide: bus fares from Dhaka 2026",
+      "url": "https://vromonguide.com/bus-fare-from-dhaka"
+    },
+    {
+      "title": "Projuktir Vasha: Dhaka–Bagerhat bus 2026",
+      "url": "https://projuktirvasha.com/dhaka-to-bagerhat-bus-fare/"
+    },
+    {
+      "title": "Visit Bangladesh: Sixty Dome Mosque",
+      "url": "https://visitbangladesh.bd/spots/sixty-dome-mosque"
+    },
+    {
+      "title": "Hidden Routes: Bagerhat 2026",
+      "url": "https://hiddenroutes.in/international/bangladesh/bagerhat"
+    }
+  ]
+}

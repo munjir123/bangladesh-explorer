@@ -4,7 +4,7 @@ import { formatDate, formatNumber, formatPhone } from '@/lib/format';
 import { EMERGENCY_NUMBERS } from '@/lib/travel';
 import { GITHUB_URL } from '@/lib/site';
 import type { CheatSheet } from '@/lib/types';
-import { RouteMap } from './RouteMap';
+import { CountryOutline, RouteMap } from './RouteMap';
 
 const headingClass = 'font-display text-2xl print:text-2xl';
 
@@ -37,6 +37,7 @@ export async function CheatSheetView({ sheet, locale }: { sheet: CheatSheet; loc
           )}
         </div>
         <div className="mx-auto h-64 w-48 print:h-56 print:w-44">
+          <CountryOutline />
           <RouteMap
             sheet={sheet}
             locale={locale}

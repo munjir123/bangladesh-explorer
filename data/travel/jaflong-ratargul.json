@@ -1,0 +1,169 @@
+{
+  "slug": "jaflong-ratargul",
+  "district_id": "BD6091",
+  "collected": "2027-01-01",
+  "name": {
+    "bn": "জাফলং ও রাতারগুল",
+    "en": "Jaflong and Ratargul"
+  },
+  "summary": {
+    "bn": "পাহাড়ি নদী আর জলে ডোবা বন, সিলেট শহর থেকে এক দিনের দুটি ভ্রমণ।",
+    "en": "A hill river and a flooded forest: two day trips from Sylhet city."
+  },
+  "start": {
+    "name": {
+      "bn": "ঢাকা",
+      "en": "Dhaka"
+    },
+    "position": [
+      90.41,
+      23.73
+    ]
+  },
+  "end": {
+    "name": {
+      "bn": "সিলেট",
+      "en": "Sylhet"
+    },
+    "position": [
+      91.87,
+      24.9
+    ]
+  },
+  "journey": {
+    "bn": "সিলেট পর্যন্ত বাসে ৫½–৮ ঘণ্টা",
+    "en": "5½–8 hours to Sylhet by bus"
+  },
+  "steps": [
+    {
+      "bn": "ঢাকা থেকে পারাবত, জয়ন্তিকা, কালনী বা উপবন ট্রেনে সিলেট যান: eticket.railway.gov.bd। সায়েদাবাদ থেকে বাসও আছে।",
+      "en": "Go to Sylhet on the Parabat, Jayantika, Kalni or Upaban train: eticket.railway.gov.bd. Buses leave from Sayedabad."
+    },
+    {
+      "bn": "জাফলং: সিলেট থেকে জাফলং বা তামাবিলের বাস ধরুন, অথবা সারা দিনের জন্য সিএনজি নিন।",
+      "en": "Jaflong: take a bus from Sylhet towards Jaflong or Tamabil, or hire a CNG auto-rickshaw for the day."
+    },
+    {
+      "bn": "রাতারগুল: সিলেটের আম্বরখানা থেকে সিএনজি নিন, তারপর ঘাট থেকে নৌকায় বনে ঢুকুন।",
+      "en": "Ratargul: take a CNG from Ambarkhana in Sylhet, then enter the forest by rowing boat."
+    },
+    {
+      "bn": "নৌকা ও গাড়ির মোট ভাড়া ওঠার আগেই ঠিক করুন।",
+      "en": "Agree the total price of boats and vehicles before you get in."
+    }
+  ],
+  "fares": [
+    {
+      "item": {
+        "bn": "ট্রেন, শোভন চেয়ার",
+        "en": "Train, Shovan Chair"
+      },
+      "low": 410,
+      "high": 410
+    },
+    {
+      "item": {
+        "bn": "ট্রেন, স্নিগ্ধা (এসি চেয়ার)",
+        "en": "Train, Snigdha (AC chair)"
+      },
+      "low": 788,
+      "high": 788
+    },
+    {
+      "item": {
+        "bn": "বাস, নন-এসি",
+        "en": "Bus, non-AC"
+      },
+      "low": 580,
+      "high": 800
+    },
+    {
+      "item": {
+        "bn": "বাস, এসি",
+        "en": "Bus, AC"
+      },
+      "low": 900,
+      "high": 1800
+    },
+    {
+      "item": {
+        "bn": "সিলেট–জাফলং বাস",
+        "en": "Sylhet–Jaflong bus"
+      },
+      "low": 60,
+      "high": 150
+    },
+    {
+      "item": {
+        "bn": "জাফলং, সিএনজি সারা দিন (পুরো গাড়ি)",
+        "en": "Jaflong, CNG for the day (whole vehicle)"
+      },
+      "low": 1500,
+      "high": 3000
+    },
+    {
+      "item": {
+        "bn": "রাতারগুল, সিএনজি (পুরো গাড়ি)",
+        "en": "Ratargul, CNG (whole vehicle)"
+      },
+      "low": 1200,
+      "high": 2000
+    },
+    {
+      "item": {
+        "bn": "রাতারগুল, নৌকা (পুরো নৌকা)",
+        "en": "Ratargul, boat (whole boat)"
+      },
+      "low": 750,
+      "high": 1500
+    },
+    {
+      "item": {
+        "bn": "রাতারগুল প্রবেশ ফি",
+        "en": "Ratargul entry"
+      },
+      "low": 50,
+      "high": 57,
+      "note": {
+        "bn": "সঙ্গে নৌকা ফি লাগতে পারে",
+        "en": "A boat fee may be added"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "bn": "রাতারগুলে পানি থাকে বর্ষায়, শীতে অনেকটা শুকিয়ে যায়।",
+      "en": "Ratargul is flooded in the rainy season and largely dry in winter."
+    },
+    {
+      "bn": "পাহাড়ি ঢলে হঠাৎ পানি বাড়ে। স্রোতে নামবেন না, লাইফ জ্যাকেট পরুন।",
+      "en": "Hill water can rise suddenly. Stay out of the current and wear a life jacket."
+    },
+    {
+      "bn": "জাফলং সীমান্তের পাশে। সীমানা চিহ্ন পার হবেন না।",
+      "en": "Jaflong is on the border. Do not cross the boundary markers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bangladesh Railways guide: Dhaka–Sylhet fares 2026",
+      "url": "https://bangladeshrailways.com/dhaka-to-sylhet-train-ticket-price/"
+    },
+    {
+      "title": "Unseen Bangladesh: Dhaka–Sylhet fares 2026",
+      "url": "https://unseenbangladesh.com/en/blog/dhaka-to-sylhet-bus-train-flight-fare"
+    },
+    {
+      "title": "Unseen Bangladesh: Jaflong",
+      "url": "https://unseenbangladesh.com/en/blog/jaflong-travel-guide-sylhet-how-to-go-cost"
+    },
+    {
+      "title": "Beautiful Bangladesh: Jaflong",
+      "url": "https://beautifulbangladesh.gov.bd/loc/sylhet/124"
+    },
+    {
+      "title": "Ghorafera: places in Sylhet",
+      "url": "https://ghorafera.com/best-places-to-visit-in-sylhet"
+    }
+  ]
+}
