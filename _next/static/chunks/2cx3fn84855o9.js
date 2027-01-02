@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,57050,a=>{"use strict";var b=a.i(43476),c=a.i(94245);a.s(["RetryButton",0,function(){let a=(0,c.f)("Offline");return(0,b.jsx)("button",{type:"button",className:"btn-primary",onClick:()=>window.location.reload(),children:a("retry")})}])}]);

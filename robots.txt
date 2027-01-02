@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://munjir123.github.io/bangladesh-explorer/sitemap.xml

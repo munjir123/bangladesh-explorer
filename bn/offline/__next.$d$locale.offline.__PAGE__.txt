@@ -1,0 +1,30 @@
+3:"$Sreact.fragment"
+4:"/bangladesh-explorer/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/bangladesh-explorer/_next/static/chunks/0a98wkxk1ousi.js"
+c:"/bangladesh-explorer/_next/static/chunks/0pfyuxl2gacyj.js"
+d:"/bangladesh-explorer/_next/static/chunks/2cx3fn84855o9.js"
+e:I[57050,["$b","$c","$d"],"RetryButton"]
+f:I[77105,["$b","$c","$d"],"default"]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-2xl px-4 py-24 text-center","children":[["$","h1",null,{"className":"font-display text-4xl leading-snug","children":"আপনি অফলাইনে আছেন"}],["$","p",null,{"className":"mt-3 text-lg text-muted","children":"এই পাতাটি আপনার ডিভাইসে সংরক্ষিত নেই। মানচিত্র, ভ্রমণ চিটশিট ও কুইজ হয়তো খুলবে।"}],["$","div",null,{"className":"mt-8 flex flex-wrap justify-center gap-3","children":[["$","$Le",null,{}],[["$","$Lf","map",{"href":"/bn/map","localeCookie":{"name":"NEXT_LOCALE","sameSite":"lax"},"className":"btn-quiet","children":"মানচিত্র"}],["$","$Lf","travel",{"href":"/bn/travel","localeCookie":"$a:0:1:d:r:props:children:0:props:children:2:props:children:1:0:props:localeCookie","className":"btn-quiet","children":"ভ্রমণ"}],["$","$Lf","quiz",{"href":"/bn/quiz","localeCookie":"$a:0:1:d:r:props:children:0:props:children:2:props:children:1:0:props:localeCookie","className":"btn-quiet","children":"কুইজ"}]]]}]]}],[["$","script","script-0",{"src":"/bangladesh-explorer/_next/static/chunks/2cx3fn84855o9.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+2:[["children",{"s":"offline","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"bn","s":["geojson"]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#142621","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"আপনি অফলাইনে আছেন | বাংলাদেশ এক্সপ্লোরার"}],["$","meta","1",{"name":"description","content":"বাংলাদেশের মানচিত্র ও ভূগোলের উন্মুক্ত, দ্বিভাষিক সংগ্রহ।"}],["$","link","2",{"rel":"manifest","href":"/bangladesh-explorer/bn/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"property":"og:title","content":"আপনি অফলাইনে আছেন | বাংলাদেশ এক্সপ্লোরার"}],["$","meta","5",{"property":"og:description","content":"বাংলাদেশের মানচিত্র ও ভূগোলের উন্মুক্ত, দ্বিভাষিক সংগ্রহ।"}],["$","meta","6",{"property":"og:site_name","content":"বাংলাদেশ এক্সপ্লোরার"}],["$","meta","7",{"property":"og:locale","content":"bn_BD"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"আপনি অফলাইনে আছেন | বাংলাদেশ এক্সপ্লোরার"}],["$","meta","11",{"name":"twitter:description","content":"বাংলাদেশের মানচিত্র ও ভূগোলের উন্মুক্ত, দ্বিভাষিক সংগ্রহ।"}],["$","link","12",{"rel":"icon","href":"/bangladesh-explorer/icon.svg?icon.2_hery_p6atuy.svg","sizes":"any","type":"image/svg+xml"}],["$","link","13",{"rel":"apple-touch-icon","href":"/bangladesh-explorer/apple-icon.png?apple-icon.1ev8ysn82gtzz.png","sizes":"180x180","type":"image/png"}],["$","$L18","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"Azma6LVEq2aNY5Tqvvc2a"}
+12:null
+1a:true
+9:300
+9:C
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

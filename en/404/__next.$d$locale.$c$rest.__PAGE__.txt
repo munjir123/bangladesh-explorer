@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/bangladesh-explorer/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+c:I[97367,["$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$4"],"$12"]
+14:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"rest","t":"c","k":"404","s":["blog","explore","manifest.webmanifest","map","offline","quiz","travel"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["geojson"]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#142621","media":"(prefers-color-scheme: dark)"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bangladesh Explorer"}],["$","meta","1",{"name":"description","content":"An open-source, bilingual map and geography library for Bangladesh."}],["$","link","2",{"rel":"manifest","href":"/bangladesh-explorer/en/manifest.webmanifest"}],["$","meta","3",{"property":"og:title","content":"Bangladesh Explorer"}],["$","meta","4",{"property":"og:description","content":"An open-source, bilingual map and geography library for Bangladesh."}],["$","meta","5",{"property":"og:site_name","content":"Bangladesh Explorer"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Bangladesh Explorer"}],["$","meta","10",{"name":"twitter:description","content":"An open-source, bilingual map and geography library for Bangladesh."}],["$","link","11",{"rel":"icon","href":"/bangladesh-explorer/icon.svg?icon.2_hery_p6atuy.svg","sizes":"any","type":"image/svg+xml"}],["$","link","12",{"rel":"apple-touch-icon","href":"/bangladesh-explorer/apple-icon.png?apple-icon.1ev8ysn82gtzz.png","sizes":"180x180","type":"image/png"}],["$","$L14","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"u":"$@16","b":"Azma6LVEq2aNY5Tqvvc2a"}
+b:E{"digest":"NEXT_HTTP_ERROR_FALLBACK;404"}
+e:null
+16:true
+9:300
+9:C
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"
