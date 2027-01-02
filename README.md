@@ -4,6 +4,8 @@ An open-source, bilingual (Bangla and English) interactive map and geography pla
 
 বাংলাদেশের মানচিত্র ও ভূগোলের উন্মুক্ত, দ্বিভাষিক প্ল্যাটফর্ম।
 
+**[Open the site · সাইটটি দেখুন](https://munjir123.github.io/bangladesh-explorer/)**
+
 | Home (বাংলা)                                              | Map                                             |
 | --------------------------------------------------------- | ----------------------------------------------- |
 | ![Home page](docs/screenshots/home.jpg)                   | ![Division details](docs/screenshots/map.jpg)   |
@@ -85,10 +87,13 @@ map tiles are not saved, because OpenStreetMap does not allow bulk downloads.
 
 ### GitHub Pages
 
-Choose **Settings → Pages → Source → GitHub Actions** once. Every push to `main` is then deployed by the
-[workflow](.github/workflows/deploy.yml), which builds plain files with `STATIC_EXPORT=1`. The address is
-`https://<owner>.github.io/<repository>/`. Future features that need a server, such as accounts, will not
-work on GitHub Pages.
+Live at **<https://munjir123.github.io/bangladesh-explorer/>**. Every push to `main` is checked and built by
+the [workflow](.github/workflows/deploy.yml), which puts the finished site on the `gh-pages` branch. Do not
+edit that branch; it is overwritten each time.
+
+In a fork, start the workflow by hand once from the Actions tab. If the site does not appear, choose
+**Settings → Pages → Source → Deploy from a branch → `gh-pages`**. GitHub Pages serves plain files, built
+with `STATIC_EXPORT=1`, so future features that need a server, such as accounts, will not work there.
 
 Links made with `Link` get the `/<repository>` folder by themselves. Put `BASE_PATH` from `lib/site.ts` in
 front of any other address, such as a file in `public/`.

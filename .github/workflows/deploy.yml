@@ -1,6 +1,8 @@
 # Checks every push and pull request, then deploys `main` to GitHub Pages and, if you set it up, Vercel.
 #
-# GITHUB PAGES: choose Settings > Pages > Source > "GitHub Actions" once. Until then it is skipped.
+# GITHUB PAGES serves the branch gh-pages, which this workflow overwrites with the built site. In a
+# fork, run the workflow by hand once to create the branch. Then, if GitHub has not done so itself,
+# choose Settings > Pages > Source > "Deploy from a branch" > gh-pages.
 #
 # VERCEL (optional) needs these secrets (Settings > Secrets and variables > Actions):
 #   VERCEL_TOKEN       https://vercel.com/account/tokens
@@ -40,72 +42,61 @@ jobs:
       - run: npm run typecheck
       - run: npm run build
 
-  pages-build:
+  pages:
     needs: check
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
       pages: read
-    outputs:
-      enabled: ${{ steps.site.outputs.enabled }}
     steps:
+      - uses: actions/checkout@v7
       - id: site
-        name: Is GitHub Pages turned on?
+        name: Find the address of the site
         env:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
           REPOSITORY: ${{ github.event.repository.name }}
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ -z "$(git ls-remote --heads origin gh-pages)" ]; then
+            echo "::notice::There is no gh-pages branch, so nothing was deployed to GitHub Pages."
+            exit 0
+          fi
           page=$(gh api "repos/$GITHUB_REPOSITORY/pages") || page='{}'
-          source=$(jq -r '.build_type // "none"' <<< "$page")
           url=$(jq -r --arg usual "https://${OWNER,,}.github.io/$REPOSITORY" '.html_url // $usual' <<< "$page")
           url=${url%/}
           folder=${url#*://*/}
           if [ "$folder" = "$url" ]; then folder=; else folder=/$folder; fi
-          echo "Pages source: $source, address: $url, folder: $folder"
+          echo "Address: $url, folder: $folder"
           echo "url=$url" >> "$GITHUB_OUTPUT"
           echo "folder=$folder" >> "$GITHUB_OUTPUT"
-          # A run started by hand always tries, so that GitHub's own error shows what is wrong.
-          if [ "$source" = workflow ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
-            echo "enabled=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "::warning::Not deployed. Choose Settings > Pages > Source > GitHub Actions, then run this workflow again."
-          fi
-      - if: steps.site.outputs.enabled == 'true'
-        uses: actions/checkout@v7
-      - if: steps.site.outputs.enabled == 'true'
+      - if: steps.site.outputs.url
         uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
-      - if: steps.site.outputs.enabled == 'true'
+      - if: steps.site.outputs.url
         run: npm ci
-      - if: steps.site.outputs.enabled == 'true'
+      - if: steps.site.outputs.url
         run: npm run build
         env:
           STATIC_EXPORT: '1'
           NEXT_PUBLIC_BASE_PATH: ${{ steps.site.outputs.folder }}
           NEXT_PUBLIC_SITE_URL: ${{ steps.site.outputs.url }}
           NEXT_PUBLIC_GITHUB_URL: ${{ github.server_url }}/${{ github.repository }}
-      - if: steps.site.outputs.enabled == 'true'
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: out
-
-  pages-deploy:
-    needs: pages-build
-    if: needs.pages-build.outputs.enabled == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
+      - if: steps.site.outputs.url
+        name: Publish to the branch gh-pages
+        env:
+          GIT_INDEX_FILE: ${{ runner.temp }}/gh-pages.index
+        run: |
+          # Without this file, GitHub leaves out the folder _next.
+          touch out/.nojekyll
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git --work-tree=out add --all --force .
+          # One commit without history, so that old builds do not pile up in the repository.
+          commit=$(git commit-tree "$(git write-tree)" -m "Publish the site from ${GITHUB_SHA::7}")
+          git push --force origin "$commit:refs/heads/gh-pages"
 
   vercel:
     needs: check
