@@ -54,10 +54,20 @@ jobs:
         name: Is GitHub Pages turned on?
         env:
           GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          REPOSITORY: ${{ github.event.repository.name }}
         run: |
-          source=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type) || true
-          echo "Pages source: $source"
-          if [ "$source" = workflow ]; then
+          page=$(gh api "repos/$GITHUB_REPOSITORY/pages") || page='{}'
+          source=$(jq -r '.build_type // "none"' <<< "$page")
+          url=$(jq -r --arg usual "https://${OWNER,,}.github.io/$REPOSITORY" '.html_url // $usual' <<< "$page")
+          url=${url%/}
+          folder=${url#*://*/}
+          if [ "$folder" = "$url" ]; then folder=; else folder=/$folder; fi
+          echo "Pages source: $source, address: $url, folder: $folder"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "folder=$folder" >> "$GITHUB_OUTPUT"
+          # A run started by hand always tries, so that GitHub's own error shows what is wrong.
+          if [ "$source" = workflow ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           else
             echo "::warning::Not deployed. Choose Settings > Pages > Source > GitHub Actions, then run this workflow again."
@@ -70,16 +80,13 @@ jobs:
           node-version: 22
           cache: npm
       - if: steps.site.outputs.enabled == 'true'
-        id: pages
-        uses: actions/configure-pages@v6
-      - if: steps.site.outputs.enabled == 'true'
         run: npm ci
       - if: steps.site.outputs.enabled == 'true'
         run: npm run build
         env:
           STATIC_EXPORT: '1'
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.site.outputs.folder }}
+          NEXT_PUBLIC_SITE_URL: ${{ steps.site.outputs.url }}
           NEXT_PUBLIC_GITHUB_URL: ${{ github.server_url }}/${{ github.repository }}
       - if: steps.site.outputs.enabled == 'true'
         uses: actions/upload-pages-artifact@v5
